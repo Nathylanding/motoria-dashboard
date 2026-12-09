@@ -18,6 +18,9 @@
       --jetour: #f97316;
       --karry: #a855f7;
       --rely: #eab308;
+      --wa: #22c55e;
+      --form: #38bdf8;
+      --other: #a78bfa;
       --pos: #22c55e;
       --neg: #ef4444;
     }
@@ -29,9 +32,7 @@
       display: flex; flex-wrap: wrap; justify-content: space-between;
       align-items: center; gap: 16px; margin-bottom: 20px;
     }
-    .brand-header {
-      display: flex; align-items: center; gap: 14px;
-    }
+    .brand-header { display: flex; align-items: center; gap: 14px; }
     .motoria-mark {
       width: 48px; height: 48px; border-radius: 10px;
       background: #060911; border: 1px solid var(--border);
@@ -105,7 +106,7 @@
       display: grid; grid-template-columns: 1fr 1fr;
       gap: 16px; margin-bottom: 22px;
     }
-    @media (max-width: 1024px) { .grid-charts { grid-template-columns: 1fr; } }
+    @media (max-width: 1080px) { .grid-charts { grid-template-columns: 1fr; } }
 
     .panel {
       background: var(--card); border: 1px solid var(--border);
@@ -113,12 +114,58 @@
     }
     .grid-charts .panel { margin-bottom: 0; }
     .panel-head {
-      display: flex; justify-content: space-between; align-items: center;
+      display: flex; justify-content: space-between; align-items: flex-start;
       flex-wrap: wrap; gap: 10px; margin-bottom: 14px;
     }
-    .panel h2 { font-size: 1.02rem; font-weight: 600; }
-    .panel .hint { color: var(--muted); font-size: 0.8rem; }
+    .panel h2 { font-size: 1.04rem; font-weight: 700; }
+    .panel .hint { color: var(--muted); font-size: 0.82rem; margin-top: 3px; }
     .chart-wrap { position: relative; height: 310px; }
+
+    .seg-toggle {
+      display: inline-flex; background: var(--bg); border: 1px solid var(--border);
+      border-radius: 8px; padding: 3px; gap: 2px;
+    }
+    .seg-btn {
+      background: transparent; color: var(--muted); border: none;
+      padding: 6px 12px; border-radius: 6px; font-size: 0.8rem;
+      font-weight: 700; cursor: pointer; transition: all 0.15s ease;
+    }
+    .seg-btn.active { background: #ea580c; color: #ffffff; }
+
+    .donut-layout {
+      display: grid; grid-template-columns: 220px 1fr;
+      gap: 20px; align-items: center; min-height: 245px;
+    }
+    @media (max-width: 640px) {
+      .donut-layout { grid-template-columns: 1fr; justify-items: center; }
+    }
+    .donut-canvas-box {
+      position: relative; width: 210px; height: 210px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .donut-center {
+      position: absolute; inset: 0;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      pointer-events: none; text-align: center;
+    }
+    .donut-center .dc-val { font-size: 1.55rem; font-weight: 800; line-height: 1.1; }
+    .donut-center .dc-lbl { font-size: 0.78rem; color: var(--muted); margin-top: 3px; }
+
+    .breakdown-list { display: flex; flex-direction: column; gap: 10px; width: 100%; }
+    .breakdown-row {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; background: var(--bg); border: 1px solid var(--border);
+      padding: 11px 14px; border-radius: 10px; cursor: pointer;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .breakdown-row:hover { border-color: #475569; background: var(--card-2); }
+    .breakdown-row.selected { border-color: var(--accent); background: rgba(56, 189, 248, 0.08); }
+    .br-left { display: flex; align-items: center; gap: 10px; font-weight: 600; font-size: 0.9rem; }
+    .br-dot { width: 10px; height: 10px; border-radius: 999px; flex-shrink: 0; }
+    .br-right { display: flex; align-items: baseline; gap: 8px; }
+    .br-val { font-weight: 700; font-size: 0.92rem; }
+    .br-pct { color: var(--muted); font-size: 0.8rem; min-width: 54px; text-align: right; }
 
     .table-wrap {
       max-height: 460px; overflow: auto;
@@ -181,9 +228,10 @@
         <div class="filter-box">
           <label for="origin-filter">Canal / Origen</label>
           <select id="origin-filter">
-            <option value="ALL">Todos (Form + WhatsApp)</option>
-            <option value="FORM">Formulario</option>
+            <option value="ALL">Todos (WhatsApp + Formulario + Otros)</option>
             <option value="WHATSAPP">WhatsApp</option>
+            <option value="FORM">Formulario</option>
+            <option value="OTHER">Otros</option>
           </select>
         </div>
 
@@ -208,44 +256,78 @@
     <section class="grid-charts">
       <div class="panel">
         <div class="panel-head">
-          <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
-          <span class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</span>
+          <div>
+            <h2>Distribución por Canal (WhatsApp y Formulario)</h2>
+            <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
+          </div>
+          <div class="seg-toggle" id="channel-metric-toggle">
+            <button class="seg-btn active" data-metric="LEADS">Leads</button>
+            <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+          </div>
+        </div>
+        <div class="donut-layout">
+          <div class="donut-canvas-box">
+            <canvas id="channelDonutChart"></canvas>
+            <div class="donut-center">
+              <div class="dc-val" id="channel-center-val">0</div>
+              <div class="dc-lbl" id="channel-center-lbl">Leads total</div>
+            </div>
+          </div>
+          <div class="breakdown-list" id="channel-breakdown-list"></div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Distribución por Marca</h2>
+            <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
+          </div>
+          <div class="seg-toggle" id="brand-metric-toggle">
+            <button class="seg-btn active" data-metric="LEADS">Leads</button>
+            <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+          </div>
+        </div>
+        <div class="donut-layout">
+          <div class="donut-canvas-box">
+            <canvas id="brandDonutChart"></canvas>
+            <div class="donut-center">
+              <div class="dc-val" id="brand-center-val">0</div>
+              <div class="dc-lbl" id="brand-center-lbl">Leads total</div>
+            </div>
+          </div>
+          <div class="breakdown-list" id="brand-breakdown-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-charts">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
+            <p class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</p>
+          </div>
         </div>
         <div class="chart-wrap"><canvas id="leadsDayOfMonthChart"></canvas></div>
       </div>
 
       <div class="panel">
         <div class="panel-head">
-          <h2>Comparativa Diaria de Gasto ($) — Día del Mes (1 al 31)</h2>
-          <span class="hint" id="spend-chart-hint">Mes seleccionado vs Mes pasado</span>
+          <div>
+            <h2>Comparativa Diaria de Gasto ($) — Día del Mes (1 al 31)</h2>
+            <p class="hint" id="spend-chart-hint">Mes seleccionado vs Mes pasado</p>
+          </div>
         </div>
         <div class="chart-wrap"><canvas id="spendDayOfMonthChart"></canvas></div>
-      </div>
-    </section>
-
-    <section class="grid-charts" style="margin-bottom: 22px;">
-      <div class="panel">
-        <div class="panel-head">
-          <h2>Leads por Marca</h2>
-          <span class="hint" id="brands-chart-hint">Mes seleccionado vs Mes pasado</span>
-        </div>
-        <div class="chart-wrap"><canvas id="leadsByBrandChart"></canvas></div>
-      </div>
-
-      <div class="panel">
-        <div class="panel-head">
-          <h2>Tipo de Leads: Formulario vs WhatsApp</h2>
-          <span class="hint" id="lead-type-chart-hint">Mes seleccionado vs Mes pasado</span>
-        </div>
-        <div class="chart-wrap"><canvas id="leadTypeChart"></canvas></div>
       </div>
     </section>
 
     <section class="panel">
       <div class="panel-head">
         <div>
-          <h2>Desglose por Campaña: Formulario vs WhatsApp y Gasto al Día</h2>
-          <span class="hint" id="table-subtitle"></span>
+          <h2>Desglose por Campaña: Formulario, WhatsApp y Gasto al Día</h2>
+          <p class="hint" id="table-subtitle"></p>
         </div>
       </div>
       <div class="table-wrap">
@@ -258,8 +340,9 @@
               <th class="num">Presup. Config.</th>
               <th class="num">Gasto al Día</th>
               <th class="num">Var. Gasto</th>
-              <th class="num">Form.</th>
               <th class="num">WhatsApp</th>
+              <th class="num">Form.</th>
+              <th class="num">Otros</th>
               <th class="num">Total Filtrado</th>
               <th class="num">Var. vs Mes Ant.</th>
               <th class="num">CPL</th>
@@ -273,11 +356,19 @@
 
   <script>
     let RAW = null;
-    let currentScope = "Juntos";
+    let currentAccountScope = "Juntos"; // "Juntos" | "Motoria" | "Jetour" (cuentas)
+    let channelMetric = "LEADS"; // "LEADS" | "SPEND"
+    let brandMetric = "LEADS";   // "LEADS" | "SPEND"
+
+    let channelDonutChart = null;
+    let brandDonutChart = null;
     let leadsChart = null;
     let spendChart = null;
-    let brandsChart = null;
-    let leadTypeChart = null;
+
+    const ACCOUNT_IDS = {
+      MOTORIA: "1503346277819510",
+      JETOUR: "27099064126446848"
+    };
 
     const MONTH_NAMES = {
       "01": "Enero", "02": "Febrero", "03": "Marzo", "04": "Abril",
@@ -290,6 +381,13 @@
 
     const fmtMoney = (n) => (n === null || n === undefined || Number.isNaN(Number(n)))
       ? "-" : "$" + Number(n).toLocaleString("es-EC", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+
+    function resolveAccountKey(campObj) {
+      if (campObj.account_id === ACCOUNT_IDS.MOTORIA) return "Motoria";
+      if (campObj.account_id === ACCOUNT_IDS.JETOUR) return "Jetour";
+      if (campObj.brand === "Motoria") return "Motoria";
+      return "Jetour";
+    }
 
     function resolveBrand(campObj) {
       const nameL = String(campObj.campaign_name || "").toLowerCase();
@@ -308,6 +406,7 @@
     function getEnrichedCampaigns() {
       return (RAW.comparacion_campanas_diaria || []).map(c => ({
         ...c,
+        accountKey: resolveAccountKey(c),
         resolvedBrand: resolveBrand(c)
       }));
     }
@@ -349,27 +448,34 @@
       return { text: `${absTxt}${pctTxt}`, cls };
     }
 
+    function getRowChannels(h) {
+      const wa = Number(h.messaging_conversations || 0);
+      const form = Number(h.leads || 0);
+      const other = Number(h.other_leads || 0);
+      return { wa, form, other, total: wa + form + other };
+    }
+
     function getOriginCount(row, origin) {
-      const form = Number(row.leads || 0);
-      const wa = Number(row.messaging_conversations || 0);
-      if (origin === "FORM") return form;
+      const { wa, form, other, total } = getRowChannels(row);
       if (origin === "WHATSAPP") return wa;
-      return form + wa;
+      if (origin === "FORM") return form;
+      if (origin === "OTHER") return other;
+      return total;
     }
 
     function originLabel(origin) {
       if (origin === "FORM") return "Formulario";
       if (origin === "WHATSAPP") return "WhatsApp";
-      return "Form + WhatsApp";
+      if (origin === "OTHER") return "Otros";
+      return "Todos los canales";
     }
 
-    function matchesFilters(camp, brandFilter) {
-      const b = camp.resolvedBrand;
-      if (currentScope === "Motoria" && b !== "Motoria") return false;
-      if (currentScope === "Jetour" && !["Jetour", "Karry", "Rely"].includes(b)) return false;
-
-      if (brandFilter && brandFilter !== "ALL") {
-        if (b !== brandFilter) return false;
+    function matchesAccountAndBrand(camp, brandFilter) {
+      if (currentAccountScope !== "Juntos" && camp.accountKey !== currentAccountScope) {
+        return false;
+      }
+      if (brandFilter && brandFilter !== "ALL" && camp.resolvedBrand !== brandFilter) {
+        return false;
       }
       return true;
     }
@@ -400,8 +506,8 @@
         btn.addEventListener("click", () => {
           document.querySelectorAll(".scope-btn").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
-          currentScope = btn.dataset.scope;
-          if (currentScope === "Motoria") {
+          currentAccountScope = btn.dataset.scope;
+          if (currentAccountScope === "Motoria") {
             document.getElementById("brand-filter").value = "ALL";
           }
           populateCampaignFilter();
@@ -409,10 +515,28 @@
         });
       });
 
+      document.querySelectorAll("#channel-metric-toggle .seg-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#channel-metric-toggle .seg-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          channelMetric = btn.dataset.metric;
+          renderDonuts();
+        });
+      });
+
+      document.querySelectorAll("#brand-metric-toggle .seg-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#brand-metric-toggle .seg-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          brandMetric = btn.dataset.metric;
+          renderDonuts();
+        });
+      });
+
       document.getElementById("brand-filter").addEventListener("change", () => {
         const bf = document.getElementById("brand-filter").value;
-        if (["Jetour", "Karry", "Rely"].includes(bf) && currentScope === "Motoria") {
-          currentScope = "Jetour";
+        if (["Jetour", "Karry", "Rely"].includes(bf) && currentAccountScope === "Motoria") {
+          currentAccountScope = "Jetour";
           document.querySelectorAll(".scope-btn").forEach(b => {
             b.classList.toggle("active", b.dataset.scope === "Jetour");
           });
@@ -450,11 +574,11 @@
       const brandFilter = document.getElementById("brand-filter").value;
       const prev = sel.value;
 
-      const labelScope = brandFilter !== "ALL" ? brandFilter : currentScope;
-      sel.innerHTML = `<option value="ALL">Todas las campañas (${labelScope})</option>`;
+      const scopeLbl = brandFilter !== "ALL" ? brandFilter : currentAccountScope;
+      sel.innerHTML = `<option value="ALL">Todas las campañas (${scopeLbl})</option>`;
 
       getEnrichedCampaigns()
-        .filter(c => matchesFilters(c, brandFilter))
+        .filter(c => matchesAccountAndBrand(c, brandFilter))
         .forEach(c => {
           const opt = document.createElement("option");
           opt.value = c.campaign_id;
@@ -469,7 +593,7 @@
     function getActiveDailyRows(origin, brandFilter) {
       const campId = document.getElementById("campaign-filter").value;
       const camps = getEnrichedCampaigns().filter(c => {
-        if (!matchesFilters(c, brandFilter)) return false;
+        if (!matchesAccountAndBrand(c, brandFilter)) return false;
         if (campId !== "ALL" && c.campaign_id !== campId) return false;
         return true;
       });
@@ -478,12 +602,12 @@
       camps.forEach(c => {
         (c.historial_diario || []).forEach(h => {
           if (!byDate[h.fecha]) {
-            byDate[h.fecha] = { fecha: h.fecha, form: 0, wa: 0, count: 0, spend: 0 };
+            byDate[h.fecha] = { fecha: h.fecha, wa: 0, form: 0, other: 0, count: 0, spend: 0 };
           }
-          const form = Number(h.leads || 0);
-          const wa = Number(h.messaging_conversations || 0);
-          byDate[h.fecha].form += form;
-          byDate[h.fecha].wa += wa;
+          const ch = getRowChannels(h);
+          byDate[h.fecha].wa += ch.wa;
+          byDate[h.fecha].form += ch.form;
+          byDate[h.fecha].other += ch.other;
           byDate[h.fecha].count += getOriginCount(h, origin);
           byDate[h.fecha].spend += Number(h.spend || 0);
         });
@@ -504,8 +628,9 @@
         const day = Number(r.fecha.slice(8, 10));
         const item = {
           count: Number(r.count || 0),
-          form: Number(r.form || 0),
           wa: Number(r.wa || 0),
+          form: Number(r.form || 0),
+          other: Number(r.other || 0),
           spend: Number(r.spend || 0)
         };
         if (ym === selectedYM) curMap[day] = item;
@@ -521,14 +646,15 @@
       const prevSpendArr = days.map(d => (prevMap[d] !== undefined) ? prevMap[d].spend : null);
 
       let mtdCur = 0, mtdPrev = 0;
-      let mtdFormCur = 0, mtdWaCur = 0;
+      let mtdWaCur = 0, mtdFormCur = 0, mtdOtherCur = 0;
       let mtdSpendCur = 0, mtdSpendPrev = 0;
 
       for (let d = 1; d <= cutoffDay; d++) {
         if (curMap[d]) {
           mtdCur += curMap[d].count;
-          mtdFormCur += curMap[d].form;
           mtdWaCur += curMap[d].wa;
+          mtdFormCur += curMap[d].form;
+          mtdOtherCur += curMap[d].other;
           mtdSpendCur += curMap[d].spend;
         }
         if (prevMap[d]) {
@@ -537,7 +663,7 @@
         }
       }
 
-      const activeScopeLabel = brandFilter !== "ALL" ? brandFilter : currentScope;
+      const activeScopeLabel = brandFilter !== "ALL" ? brandFilter : currentAccountScope;
 
       return {
         selectedYM,
@@ -552,8 +678,9 @@
         prevSpendArr,
         mtdCur,
         mtdPrev,
-        mtdFormCur,
         mtdWaCur,
+        mtdFormCur,
+        mtdOtherCur,
         mtdSpendCur: Number(mtdSpendCur.toFixed(2)),
         mtdSpendPrev: Number(mtdSpendPrev.toFixed(2))
       };
@@ -577,7 +704,7 @@
       const vUltDia = formatVarBadge(calcVar(lastDayCur, lastDayPrev), false, "positive");
 
       const mixSub = aligned.origin === "ALL"
-        ? `Form: <strong>${fmtInt(aligned.mtdFormCur)}</strong> · WhatsApp: <strong>${fmtInt(aligned.mtdWaCur)}</strong>`
+        ? `WA: <strong>${fmtInt(aligned.mtdWaCur)}</strong> · Form: <strong>${fmtInt(aligned.mtdFormCur)}</strong> · Otros: <strong>${fmtInt(aligned.mtdOtherCur)}</strong>`
         : `${labelMonth(aligned.prevYM)} (1–${aligned.cutoffDay}): ${fmtInt(aligned.mtdPrev)}`;
 
       const cards = [
@@ -619,20 +746,245 @@
       `).join("");
     }
 
-    function renderCharts(aligned, selectedYM, origin, brandFilter) {
+    function buildDonutWidget({
+      existingChart,
+      canvasId,
+      centerValId,
+      centerLblId,
+      listId,
+      items,
+      metric,
+      selectedKey,
+      onSelectKey
+    }) {
+      const isSpend = metric === "SPEND";
+      const total = items.reduce((acc, it) => acc + Number(it.value || 0), 0);
+
+      document.getElementById(centerValId).textContent = isSpend ? fmtMoney(total) : fmtInt(total);
+      document.getElementById(centerLblId).textContent = isSpend ? "Gasto total" : "Leads total";
+
+      const listEl = document.getElementById(listId);
+      listEl.innerHTML = items.map(it => {
+        const val = Number(it.value || 0);
+        const pct = total > 0 ? ((val / total) * 100).toFixed(1) : "0.0";
+        const valFormatted = isSpend ? fmtMoney(val) : `${fmtInt(val)} leads`;
+        const isSel = selectedKey && selectedKey === it.key;
+        return `
+          <div class="breakdown-row ${isSel ? "selected" : ""}" data-key="${it.key}">
+            <div class="br-left">
+              <span class="br-dot" style="background:${it.color}"></span>
+              <span>${it.label}</span>
+            </div>
+            <div class="br-right">
+              <span class="br-val">${valFormatted}</span>
+              <span class="br-pct">(${pct}%)</span>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      listEl.querySelectorAll(".breakdown-row").forEach(row => {
+        row.addEventListener("click", () => onSelectKey(row.dataset.key));
+      });
+
+      if (existingChart) existingChart.destroy();
+      const ctx = document.getElementById(canvasId).getContext("2d");
+      const chartDataValues = total > 0 ? items.map(it => Number(it.value || 0)) : items.map(() => 0);
+
+      return new Chart(ctx, {
+        type: "doughnut",
+        data: {
+          labels: items.map(it => it.label),
+          datasets: [{
+            data: chartDataValues,
+            backgroundColor: items.map(it => it.color),
+            borderColor: "#131c31",
+            borderWidth: 2,
+            hoverOffset: 4
+          }]
+        },
+        options: {
+          responsive: true,
+          maintainAspectRatio: false,
+          cutout: "66%",
+          plugins: {
+            legend: { display: false },
+            tooltip: {
+              callbacks: {
+                label: (item) => {
+                  const v = Number(item.parsed || 0);
+                  const pct = total > 0 ? ((v / total) * 100).toFixed(1) : "0.0";
+                  return `${item.label}: ${isSpend ? fmtMoney(v) : fmtInt(v)} (${pct}%)`;
+                }
+              }
+            }
+          },
+          onClick: (_, elements) => {
+            if (elements && elements.length > 0) {
+              const idx = elements[0].index;
+              if (items[idx]) onSelectKey(items[idx].key);
+            }
+          }
+        }
+      });
+    }
+
+    function renderDonuts() {
+      if (!RAW) return;
+      const selectedYM = document.getElementById("month-filter").value;
+      const brandFilter = document.getElementById("brand-filter").value;
+      const campId = document.getElementById("campaign-filter").value;
+      const origin = document.getElementById("origin-filter").value;
+      const cutoffDay = getCutoffDay(selectedYM);
+
+      let waLeads = 0, formLeads = 0, otherLeads = 0;
+      let waSpend = 0, formSpend = 0, otherSpend = 0;
+
+      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
+      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
+
+      getEnrichedCampaigns().forEach(c => {
+        if (campId !== "ALL" && c.campaign_id !== campId) return;
+        const b = c.resolvedBrand;
+
+        let campMonthLeads = 0;
+        let campMonthSpend = 0;
+        let campWaLeads = 0;
+        let campFormLeads = 0;
+
+        (c.historial_diario || []).forEach(h => {
+          const ym = h.fecha.slice(0, 7);
+          const d = Number(h.fecha.slice(8, 10));
+          if (ym === selectedYM && d <= cutoffDay) {
+            const ch = getRowChannels(h);
+            const sp = Number(h.spend || 0);
+            campWaLeads += ch.wa;
+            campFormLeads += ch.form;
+            campMonthLeads += ch.total;
+            campMonthSpend += sp;
+
+            if (matchesAccountAndBrand(c, brandFilter)) {
+              waLeads += ch.wa;
+              formLeads += ch.form;
+              otherLeads += ch.other;
+
+              const totalCh = ch.wa + ch.form;
+              if (totalCh > 0) {
+                waSpend += sp * (ch.wa / totalCh);
+                formSpend += sp * (ch.form / totalCh);
+              } else {
+                otherSpend += sp;
+              }
+            }
+          }
+        });
+
+        if (currentAccountScope === "Juntos" || c.accountKey === currentAccountScope) {
+          brandLeadsMap[b] = (brandLeadsMap[b] || 0) + campMonthLeads;
+          brandSpendMap[b] = (brandSpendMap[b] || 0) + campMonthSpend;
+        }
+      });
+
+      const channelItems = [
+        {
+          key: "WHATSAPP",
+          label: "WhatsApp",
+          value: channelMetric === "SPEND" ? Number(waSpend.toFixed(2)) : waLeads,
+          color: "#22c55e"
+        },
+        {
+          key: "FORM",
+          label: "Formulario",
+          value: channelMetric === "SPEND" ? Number(formSpend.toFixed(2)) : formLeads,
+          color: "#38bdf8"
+        },
+        {
+          key: "OTHER",
+          label: "Otros",
+          value: channelMetric === "SPEND" ? Number(otherSpend.toFixed(2)) : otherLeads,
+          color: "#a78bfa"
+        }
+      ];
+
+      channelDonutChart = buildDonutWidget({
+        existingChart: channelDonutChart,
+        canvasId: "channelDonutChart",
+        centerValId: "channel-center-val",
+        centerLblId: "channel-center-lbl",
+        listId: "channel-breakdown-list",
+        items: channelItems,
+        metric: channelMetric,
+        selectedKey: origin !== "ALL" ? origin : null,
+        onSelectKey: (key) => {
+          const sel = document.getElementById("origin-filter");
+          sel.value = sel.value === key ? "ALL" : key;
+          renderAll();
+        }
+      });
+
+      const brandPalette = {
+        Jetour: "#f97316",
+        Karry: "#a855f7",
+        Rely: "#eab308",
+        Motoria: "#38bdf8"
+      };
+
+      const brandOrder = currentAccountScope === "Motoria"
+        ? ["Motoria"]
+        : ["Jetour", "Karry", "Rely", "Motoria"];
+
+      const brandItems = brandOrder.map(b => ({
+        key: b,
+        label: b,
+        value: brandMetric === "SPEND"
+          ? Number((brandSpendMap[b] || 0).toFixed(2))
+          : (brandLeadsMap[b] || 0),
+        color: brandPalette[b] || "#38bdf8"
+      }));
+
+      brandDonutChart = buildDonutWidget({
+        existingChart: brandDonutChart,
+        canvasId: "brandDonutChart",
+        centerValId: "brand-center-val",
+        centerLblId: "brand-center-lbl",
+        listId: "brand-breakdown-list",
+        items: brandItems,
+        metric: brandMetric,
+        selectedKey: brandFilter !== "ALL" ? brandFilter : null,
+        onSelectKey: (key) => {
+          const bfSel = document.getElementById("brand-filter");
+          if (key === "Motoria") {
+            const nextScope = currentAccountScope === "Motoria" ? "Juntos" : "Motoria";
+            currentAccountScope = nextScope;
+            bfSel.value = "ALL";
+            document.querySelectorAll(".scope-btn").forEach(b => {
+              b.classList.toggle("active", b.dataset.scope === nextScope);
+            });
+          } else {
+            const nextBrand = bfSel.value === key ? "ALL" : key;
+            bfSel.value = nextBrand;
+            if (nextBrand !== "ALL" && currentAccountScope === "Motoria") {
+              currentAccountScope = "Jetour";
+              document.querySelectorAll(".scope-btn").forEach(b => {
+                b.classList.toggle("active", b.dataset.scope === "Jetour");
+              });
+            }
+          }
+          populateCampaignFilter();
+          renderAll();
+        }
+      });
+    }
+
+    function renderLineCharts(aligned) {
       const curLabel = `${labelMonth(aligned.selectedYM)} (Actual)`;
       const prevLabel = `${labelMonth(aligned.prevYM)} (Mes pasado)`;
       const oLbl = originLabel(aligned.origin);
-      const prevYM = getPrevMonthYM(selectedYM);
-      const cutoffDay = getCutoffDay(selectedYM);
-      const campId = document.getElementById("campaign-filter").value;
 
       document.getElementById("leads-chart-title").textContent =
         `Comparativa Diaria (${oLbl}) — Día del Mes (1 al 31)`;
       document.getElementById("leads-chart-hint").textContent = `${curLabel} vs ${prevLabel}`;
       document.getElementById("spend-chart-hint").textContent = `${curLabel} vs ${prevLabel}`;
-      document.getElementById("brands-chart-hint").textContent = `Días 1–${cutoffDay} · ${curLabel} vs ${prevLabel}`;
-      document.getElementById("lead-type-chart-hint").textContent = `Días 1–${cutoffDay} · ${curLabel} vs ${prevLabel}`;
 
       if (leadsChart) leadsChart.destroy();
       leadsChart = new Chart(document.getElementById("leadsDayOfMonthChart"), {
@@ -733,117 +1085,6 @@
           }
         }
       });
-
-      const allBrands = ["Motoria", "Jetour", "Karry", "Rely"];
-      const visibleBrands = brandFilter !== "ALL"
-        ? [brandFilter]
-        : (currentScope === "Motoria" ? ["Motoria"] : allBrands);
-
-      const brandCurMap = {};
-      const brandPrevMap = {};
-      allBrands.forEach(b => { brandCurMap[b] = 0; brandPrevMap[b] = 0; });
-
-      let formCur = 0, formPrev = 0, waCur = 0, waPrev = 0;
-
-      getEnrichedCampaigns().forEach(c => {
-        if (campId !== "ALL" && c.campaign_id !== campId) return;
-        const b = c.resolvedBrand;
-
-        (c.historial_diario || []).forEach(h => {
-          const ym = h.fecha.slice(0, 7);
-          const d = Number(h.fecha.slice(8, 10));
-          if (d <= cutoffDay) {
-            const val = getOriginCount(h, origin);
-            if (ym === selectedYM) {
-              brandCurMap[b] = (brandCurMap[b] || 0) + val;
-            } else if (ym === prevYM) {
-              brandPrevMap[b] = (brandPrevMap[b] || 0) + val;
-            }
-
-            if (matchesFilters(c, brandFilter)) {
-              const f = Number(h.leads || 0);
-              const w = Number(h.messaging_conversations || 0);
-              if (ym === selectedYM) {
-                formCur += f;
-                waCur += w;
-              } else if (ym === prevYM) {
-                formPrev += f;
-                waPrev += w;
-              }
-            }
-          }
-        });
-      });
-
-      if (brandsChart) brandsChart.destroy();
-      brandsChart = new Chart(document.getElementById("leadsByBrandChart"), {
-        type: "bar",
-        data: {
-          labels: visibleBrands,
-          datasets: [
-            {
-              label: curLabel,
-              data: visibleBrands.map(b => brandCurMap[b] || 0),
-              backgroundColor: "#38bdf8",
-              borderRadius: 6
-            },
-            {
-              label: prevLabel,
-              data: visibleBrands.map(b => brandPrevMap[b] || 0),
-              backgroundColor: "rgba(148, 163, 184, 0.45)",
-              borderRadius: 6
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: { legend: { labels: { color: "#e2e8f0" } } },
-          scales: {
-            x: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.08)" } },
-            y: {
-              beginAtZero: true,
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            }
-          }
-        }
-      });
-
-      if (leadTypeChart) leadTypeChart.destroy();
-      leadTypeChart = new Chart(document.getElementById("leadTypeChart"), {
-        type: "bar",
-        data: {
-          labels: ["Formulario", "WhatsApp"],
-          datasets: [
-            {
-              label: curLabel,
-              data: [formCur, waCur],
-              backgroundColor: ["#22c55e", "#f97316"],
-              borderRadius: 6
-            },
-            {
-              label: prevLabel,
-              data: [formPrev, waPrev],
-              backgroundColor: ["rgba(34, 197, 94, 0.35)", "rgba(249, 115, 22, 0.35)"],
-              borderRadius: 6
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          plugins: { legend: { labels: { color: "#e2e8f0" } } },
-          scales: {
-            x: { ticks: { color: "#cbd5e1" }, grid: { color: "rgba(148,163,184,0.08)" } },
-            y: {
-              beginAtZero: true,
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            }
-          }
-        }
-      });
     }
 
     function brandBadgeClass(brand) {
@@ -866,10 +1107,10 @@
       const brandTxt = brandFilter === "ALL" ? "Todas" : brandFilter;
 
       document.getElementById("table-subtitle").textContent =
-        `${originLabel(origin)} · Marca: ${brandTxt} · Días 1–${cutoffDay} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
+        `Cuenta: ${currentAccountScope} · ${originLabel(origin)} · Marca: ${brandTxt} · Días 1–${cutoffDay} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
 
       const rows = getEnrichedCampaigns().filter(c => {
-        if (!matchesFilters(c, brandFilter)) return false;
+        if (!matchesAccountAndBrand(c, brandFilter)) return false;
         if (campId !== "ALL" && c.campaign_id !== campId) return false;
         if (q && !c.campaign_name.toLowerCase().includes(q)) return false;
         return true;
@@ -877,19 +1118,19 @@
 
       tbody.innerHTML = rows.map(c => {
         const badgeCls = brandBadgeClass(c.resolvedBrand);
-        let curForm = 0, curWa = 0, curFiltered = 0, prevFiltered = 0;
+        let curWa = 0, curForm = 0, curOther = 0, curFiltered = 0, prevFiltered = 0;
         let curSpend = 0, prevSpend = 0;
 
         (c.historial_diario || []).forEach(h => {
           const ym = h.fecha.slice(0, 7);
           const d = Number(h.fecha.slice(8, 10));
           if (d <= cutoffDay) {
-            const form = Number(h.leads || 0);
-            const wa = Number(h.messaging_conversations || 0);
+            const ch = getRowChannels(h);
             const val = getOriginCount(h, origin);
             if (ym === selectedYM) {
-              curForm += form;
-              curWa += wa;
+              curWa += ch.wa;
+              curForm += ch.form;
+              curOther += ch.other;
               curFiltered += val;
               curSpend += Number(h.spend || 0);
             }
@@ -915,8 +1156,9 @@
             <td class="num">${presupTxt}</td>
             <td class="num">${fmtMoney(curSpend)}</td>
             <td class="num ${vGasto.cls}">${vGasto.text}</td>
-            <td class="num">${fmtInt(curForm)}</td>
             <td class="num">${fmtInt(curWa)}</td>
+            <td class="num">${fmtInt(curForm)}</td>
+            <td class="num">${fmtInt(curOther)}</td>
             <td class="num"><strong>${fmtInt(curFiltered)}</strong></td>
             <td class="num ${vCount.cls}">${vCount.text}</td>
             <td class="num">${fmtMoney(cpl)}</td>
@@ -932,7 +1174,8 @@
       const brandFilter = document.getElementById("brand-filter").value;
       const aligned = getMonthlyAlignedData(selectedYM, origin, brandFilter);
       renderKPIs(aligned);
-      renderCharts(aligned, selectedYM, origin, brandFilter);
+      renderDonuts();
+      renderLineCharts(aligned);
       renderTable();
     }
 
