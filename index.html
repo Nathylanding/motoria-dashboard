@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Motoria — Comparativa de Leads y Presupuesto</title>
+  <title>Motoria — Comparativa Diaria de Leads y Presupuesto</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     :root {
@@ -228,6 +228,9 @@
           <label for="brand-filter">Marca</label>
           <select id="brand-filter">
             <option value="ALL">Todas</option>
+            <option value="Jetour">Jetour</option>
+            <option value="Karry">Karry</option>
+            <option value="Rely">Rely</option>
           </select>
         </div>
 
@@ -383,14 +386,14 @@
 
   <script>
     let RAW = null;
-    let currentAccount = "Juntos"; // "Juntos" | "Jetour" | "Motoria"
-    let channelMetric = "LEADS";   // "LEADS" | "SPEND"
-    let brandMetric = "LEADS";     // "LEADS" | "SPEND"
+    let currentAccount = "Juntos";
+    let channelMetric = "LEADS";
+    let brandMetric = "LEADS";
 
     let channelRotationDeg = 0;
     let brandRotationDeg = 0;
-    let leadsChartMode = "line";   // "line" | "bar" | "horizontalBar"
-    let spendChartMode = "line";   // "line" | "bar" | "horizontalBar"
+    let leadsChartMode = "line";
+    let spendChartMode = "line";
 
     let channelDonutChart = null;
     let brandDonutChart = null;
@@ -424,7 +427,6 @@
     function extractPacedBrand(campObj) {
       const cname = String(campObj.campaign_name || "");
       const brackets = [...cname.matchAll(/\[([^\]]+)\]/g)].map(m => m[1].trim());
-      const ignored = new Set(["leads", "formulario", "mensajes", "whatsapp", "ns", "c", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre", "enero", "febrero", "marzo", "abril", "mayo", "junio", "2025", "2026", "2027", "month", "hibridos"]);
 
       for (const token of brackets) {
         const low = token.toLowerCase();
@@ -439,16 +441,6 @@
       if (/\brely\b/.test(nameL)) return "Rely";
       if (/\bjetour\b/.test(nameL)) return "Jetour";
       if (/\bmotoria\b/.test(nameL)) return "Motoria";
-
-      for (const token of brackets) {
-        const cleanTokens = token.split(/\s+/).filter(Boolean);
-        for (const w of cleanTokens) {
-          const wl = w.toLowerCase();
-          if (!ignored.has(wl) && !/^\d+$/.test(wl) && wl.length > 2) {
-            return w.charAt(0).toUpperCase() + w.slice(1);
-          }
-        }
-      }
 
       return resolveAccount(campObj);
     }
@@ -640,25 +632,16 @@
       const sel = document.getElementById("brand-filter");
       const prev = sel.value;
 
-      const campsInAccount = getEnrichedCampaigns().filter(
-        c => currentAccount === "Juntos" || c.accountGroup === currentAccount
-      );
-      const foundBrands = [...new Set(campsInAccount.map(c => c.pacedBrand).filter(Boolean))];
-      const preferredOrder = ["Jetour", "Karry", "Rely", "Motoria"];
-      foundBrands.sort((a, b) => {
-        const ia = preferredOrder.indexOf(a);
-        const ib = preferredOrder.indexOf(b);
-        if (ia !== -1 && ib !== -1) return ia - ib;
-        if (ia !== -1) return -1;
-        if (ib !== -1) return 1;
-        return a.localeCompare(b);
-      });
+      const allowedBrands = ["Jetour", "Karry", "Rely"];
+      sel.innerHTML =
+        `<option value="ALL">Todas</option>` +
+        allowedBrands.map(b => `<option value="${b}">${b}</option>`).join("");
 
-      sel.innerHTML = `<option value="ALL">Todas</option>` +
-        foundBrands.map(b => `<option value="${b}">${b}</option>`).join("");
-
-      if ([...sel.options].some(o => o.value === prev)) sel.value = prev;
-      else sel.value = "ALL";
+      if (allowedBrands.includes(prev) || prev === "ALL") {
+        sel.value = prev;
+      } else {
+        sel.value = "ALL";
+      }
     }
 
     function populateCampaignFilter() {
@@ -760,7 +743,6 @@
         };
       }
 
-      // MONTH (acumulado hasta día de corte)
       let cTotal = 0, sTotal = 0;
       for (let d = 1; d <= cutoffDay; d++) {
         if (dayMap[d] !== undefined) {
@@ -1004,8 +986,8 @@
       let waLeads = 0, formLeads = 0, otherLeads = 0;
       let waSpend = 0, formSpend = 0, otherSpend = 0;
 
-      const brandLeadsMap = {};
-      const brandSpendMap = {};
+      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
+      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
 
       getEnrichedCampaigns().forEach(c => {
         if (campId !== "ALL" && c.campaign_id !== campId) return;
@@ -1089,23 +1071,17 @@
         Motoria: "#38bdf8"
       };
 
-      const availableBrands = Object.keys(brandLeadsMap).filter(
-        b => (brandLeadsMap[b] || 0) > 0 || (brandSpendMap[b] || 0) > 0 || ["Jetour", "Karry", "Rely", "Motoria"].includes(b)
-      );
+      const orderedBrands = currentAccount === "Motoria"
+        ? ["Motoria"]
+        : ["Jetour", "Karry", "Rely", "Motoria"];
 
-      const orderedBrands = [...new Set(["Jetour", "Karry", "Rely", "Motoria", ...availableBrands])].filter(b => {
-        if (currentAccount === "Jetour") return b !== "Motoria" || (brandLeadsMap[b] || 0) > 0;
-        if (currentAccount === "Motoria") return b === "Motoria" || (brandLeadsMap[b] || 0) > 0;
-        return true;
-      });
-
-      const brandItems = orderedBrands.map((b, idx) => ({
+      const brandItems = orderedBrands.map(b => ({
         key: b,
         label: b,
         value: brandMetric === "SPEND"
           ? Number((brandSpendMap[b] || 0).toFixed(2))
           : (brandLeadsMap[b] || 0),
-        color: brandPalette[b] || ["#38bdf8", "#f97316", "#a855f7", "#22c55e"][idx % 4]
+        color: brandPalette[b] || "#38bdf8"
       }));
 
       brandDonutChart = buildDonutWidget({
@@ -1119,7 +1095,7 @@
         selectedKey: brandFilter !== "ALL" ? brandFilter : null,
         onSelectKey: (key) => {
           const bfSel = document.getElementById("brand-filter");
-          if ([...bfSel.options].some(o => o.value === key)) {
+          if (["Jetour", "Karry", "Rely"].includes(key)) {
             bfSel.value = bfSel.value === key ? "ALL" : key;
             populateCampaignFilter();
             renderAll();
