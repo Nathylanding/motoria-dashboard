@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Motoria — Comparativa Diaria de Leads y Presupuesto</title>
+  <title>Motoria — Comparativa de Leads y Presupuesto</title>
   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   <style>
     :root {
@@ -26,7 +26,7 @@
     }
     * { box-sizing: border-box; margin: 0; padding: 0; font-family: system-ui, -apple-system, sans-serif; }
     body { background: var(--bg); color: var(--text); padding: 24px; }
-    .container { max-width: 1440px; margin: 0 auto; }
+    .container { max-width: 1460px; margin: 0 auto; }
 
     header {
       display: flex; flex-wrap: wrap; justify-content: space-between;
@@ -80,7 +80,7 @@
     select option { background: var(--card); color: var(--text); }
     .search-box {
       background: var(--bg); border: 1px solid var(--border);
-      padding: 8px 12px; border-radius: 9px; font-size: 0.88rem; min-width: 185px;
+      padding: 8px 12px; border-radius: 9px; font-size: 0.88rem; min-width: 180px;
     }
 
     .kpis {
@@ -119,7 +119,15 @@
     }
     .panel h2 { font-size: 1.04rem; font-weight: 700; }
     .panel .hint { color: var(--muted); font-size: 0.82rem; margin-top: 3px; }
+    .panel-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
     .chart-wrap { position: relative; height: 310px; }
+
+    .rotate-btn {
+      background: var(--bg); color: var(--text); border: 1px solid var(--border);
+      padding: 6px 11px; border-radius: 8px; font-size: 0.78rem; font-weight: 700;
+      cursor: pointer; transition: all 0.15s ease;
+    }
+    .rotate-btn:hover { border-color: var(--accent); color: var(--accent); }
 
     .seg-toggle {
       display: inline-flex; background: var(--bg); border: 1px solid var(--border);
@@ -142,6 +150,7 @@
     .donut-canvas-box {
       position: relative; width: 210px; height: 210px;
       display: flex; align-items: center; justify-content: center;
+      transition: transform 0.25s ease;
     }
     .donut-center {
       position: absolute; inset: 0;
@@ -209,9 +218,9 @@
 
     <div class="toolbar">
       <div class="scope-group" id="scope-buttons">
-        <button class="scope-btn active" data-scope="Juntos">Juntos</button>
-        <button class="scope-btn" data-scope="Motoria">Motoria</button>
-        <button class="scope-btn" data-scope="Jetour">Jetour</button>
+        <button class="scope-btn active" data-scope="Juntos" title="Ambas cuentas">Juntos</button>
+        <button class="scope-btn" data-scope="Jetour" title="Cuenta 27099064126446848">Jetour</button>
+        <button class="scope-btn" data-scope="Motoria" title="Cuenta 1503346277819510">Motoria</button>
       </div>
 
       <div class="filters">
@@ -219,9 +228,15 @@
           <label for="brand-filter">Marca</label>
           <select id="brand-filter">
             <option value="ALL">Todas</option>
-            <option value="Jetour">Jetour</option>
-            <option value="Karry">Karry</option>
-            <option value="Rely">Rely</option>
+          </select>
+        </div>
+
+        <div class="filter-box">
+          <label for="granularity-filter">Periodo</label>
+          <select id="granularity-filter">
+            <option value="DAY">Día</option>
+            <option value="WEEK">Semana</option>
+            <option value="MONTH">Mes</option>
           </select>
         </div>
 
@@ -260,13 +275,16 @@
             <h2>Distribución por Canal (WhatsApp y Formulario)</h2>
             <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
           </div>
-          <div class="seg-toggle" id="channel-metric-toggle">
-            <button class="seg-btn active" data-metric="LEADS">Leads</button>
-            <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-channel-donut" type="button">↻ Rotar</button>
+            <div class="seg-toggle" id="channel-metric-toggle">
+              <button class="seg-btn active" data-metric="LEADS">Leads</button>
+              <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+            </div>
           </div>
         </div>
         <div class="donut-layout">
-          <div class="donut-canvas-box">
+          <div class="donut-canvas-box" id="channel-donut-box">
             <canvas id="channelDonutChart"></canvas>
             <div class="donut-center">
               <div class="dc-val" id="channel-center-val">0</div>
@@ -283,13 +301,16 @@
             <h2>Distribución por Marca</h2>
             <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
           </div>
-          <div class="seg-toggle" id="brand-metric-toggle">
-            <button class="seg-btn active" data-metric="LEADS">Leads</button>
-            <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-brand-donut" type="button">↻ Rotar</button>
+            <div class="seg-toggle" id="brand-metric-toggle">
+              <button class="seg-btn active" data-metric="LEADS">Leads</button>
+              <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+            </div>
           </div>
         </div>
         <div class="donut-layout">
-          <div class="donut-canvas-box">
+          <div class="donut-canvas-box" id="brand-donut-box">
             <canvas id="brandDonutChart"></canvas>
             <div class="donut-center">
               <div class="dc-val" id="brand-center-val">0</div>
@@ -308,6 +329,9 @@
             <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
             <p class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</p>
           </div>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-leads-line" type="button">↻ Rotar</button>
+          </div>
         </div>
         <div class="chart-wrap"><canvas id="leadsDayOfMonthChart"></canvas></div>
       </div>
@@ -317,6 +341,9 @@
           <div>
             <h2>Comparativa Diaria de Gasto ($) — Día del Mes (1 al 31)</h2>
             <p class="hint" id="spend-chart-hint">Mes seleccionado vs Mes pasado</p>
+          </div>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-spend-line" type="button">↻ Rotar</button>
           </div>
         </div>
         <div class="chart-wrap"><canvas id="spendDayOfMonthChart"></canvas></div>
@@ -356,18 +383,23 @@
 
   <script>
     let RAW = null;
-    let currentAccountScope = "Juntos"; // "Juntos" | "Motoria" | "Jetour" (cuentas)
-    let channelMetric = "LEADS"; // "LEADS" | "SPEND"
-    let brandMetric = "LEADS";   // "LEADS" | "SPEND"
+    let currentAccount = "Juntos"; // "Juntos" | "Jetour" | "Motoria"
+    let channelMetric = "LEADS";   // "LEADS" | "SPEND"
+    let brandMetric = "LEADS";     // "LEADS" | "SPEND"
+
+    let channelRotationDeg = 0;
+    let brandRotationDeg = 0;
+    let leadsChartMode = "line";   // "line" | "bar" | "horizontalBar"
+    let spendChartMode = "line";   // "line" | "bar" | "horizontalBar"
 
     let channelDonutChart = null;
     let brandDonutChart = null;
     let leadsChart = null;
     let spendChart = null;
 
-    const ACCOUNT_IDS = {
-      MOTORIA: "1503346277819510",
-      JETOUR: "27099064126446848"
+    const ACCOUNTS = {
+      JETOUR: "27099064126446848",
+      MOTORIA: "1503346277819510"
     };
 
     const MONTH_NAMES = {
@@ -382,32 +414,50 @@
     const fmtMoney = (n) => (n === null || n === undefined || Number.isNaN(Number(n)))
       ? "-" : "$" + Number(n).toLocaleString("es-EC", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 
-    function resolveAccountKey(campObj) {
-      if (campObj.account_id === ACCOUNT_IDS.MOTORIA) return "Motoria";
-      if (campObj.account_id === ACCOUNT_IDS.JETOUR) return "Jetour";
-      if (campObj.brand === "Motoria") return "Motoria";
+    function resolveAccount(campObj) {
+      if (campObj.account_id === ACCOUNTS.JETOUR) return "Jetour";
+      if (campObj.account_id === ACCOUNTS.MOTORIA) return "Motoria";
+      if (String(campObj.brand || "").toLowerCase() === "motoria") return "Motoria";
       return "Jetour";
     }
 
-    function resolveBrand(campObj) {
-      const nameL = String(campObj.campaign_name || "").toLowerCase();
-      if (/\bkarry\b/.test(nameL) || nameL.includes("[karry") || nameL.includes("karry]")) {
-        return "Karry";
+    function extractPacedBrand(campObj) {
+      const cname = String(campObj.campaign_name || "");
+      const brackets = [...cname.matchAll(/\[([^\]]+)\]/g)].map(m => m[1].trim());
+      const ignored = new Set(["leads", "formulario", "mensajes", "whatsapp", "ns", "c", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre", "enero", "febrero", "marzo", "abril", "mayo", "junio", "2025", "2026", "2027", "month", "hibridos"]);
+
+      for (const token of brackets) {
+        const low = token.toLowerCase();
+        if (low.includes("karry")) return "Karry";
+        if (low.includes("rely")) return "Rely";
+        if (low.includes("jetour")) return "Jetour";
+        if (low.includes("motoria")) return "Motoria";
       }
-      if (/\brely\b/.test(nameL) || nameL.includes("[rely") || nameL.includes("rely]")) {
-        return "Rely";
+
+      const nameL = cname.toLowerCase();
+      if (/\bkarry\b/.test(nameL)) return "Karry";
+      if (/\brely\b/.test(nameL)) return "Rely";
+      if (/\bjetour\b/.test(nameL)) return "Jetour";
+      if (/\bmotoria\b/.test(nameL)) return "Motoria";
+
+      for (const token of brackets) {
+        const cleanTokens = token.split(/\s+/).filter(Boolean);
+        for (const w of cleanTokens) {
+          const wl = w.toLowerCase();
+          if (!ignored.has(wl) && !/^\d+$/.test(wl) && wl.length > 2) {
+            return w.charAt(0).toUpperCase() + w.slice(1);
+          }
+        }
       }
-      if (campObj.brand === "Jetour" || nameL.includes("jetour")) {
-        return "Jetour";
-      }
-      return campObj.brand || "Motoria";
+
+      return resolveAccount(campObj);
     }
 
     function getEnrichedCampaigns() {
       return (RAW.comparacion_campanas_diaria || []).map(c => ({
         ...c,
-        accountKey: resolveAccountKey(c),
-        resolvedBrand: resolveBrand(c)
+        accountGroup: resolveAccount(c),
+        pacedBrand: extractPacedBrand(c)
       }));
     }
 
@@ -471,10 +521,10 @@
     }
 
     function matchesAccountAndBrand(camp, brandFilter) {
-      if (currentAccountScope !== "Juntos" && camp.accountKey !== currentAccountScope) {
+      if (currentAccount !== "Juntos" && camp.accountGroup !== currentAccount) {
         return false;
       }
-      if (brandFilter && brandFilter !== "ALL" && camp.resolvedBrand !== brandFilter) {
+      if (brandFilter && brandFilter !== "ALL" && camp.pacedBrand !== brandFilter) {
         return false;
       }
       return true;
@@ -500,16 +550,15 @@
         `Corte al: ${refDate} · Histórico disponible: ${sinceDate} a ${untilDate}`;
 
       populateMonthFilter();
+      populateBrandFilter();
       populateCampaignFilter();
 
       document.querySelectorAll(".scope-btn").forEach(btn => {
         btn.addEventListener("click", () => {
           document.querySelectorAll(".scope-btn").forEach(b => b.classList.remove("active"));
           btn.classList.add("active");
-          currentAccountScope = btn.dataset.scope;
-          if (currentAccountScope === "Motoria") {
-            document.getElementById("brand-filter").value = "ALL";
-          }
+          currentAccount = btn.dataset.scope;
+          populateBrandFilter();
           populateCampaignFilter();
           renderAll();
         });
@@ -533,18 +582,36 @@
         });
       });
 
+      document.getElementById("rotate-channel-donut").addEventListener("click", () => {
+        channelRotationDeg = (channelRotationDeg + 90) % 360;
+        document.getElementById("channel-donut-box").style.transform = `rotate(${channelRotationDeg}deg)`;
+        document.querySelector("#channel-donut-box .donut-center").style.transform = `rotate(-${channelRotationDeg}deg)`;
+      });
+
+      document.getElementById("rotate-brand-donut").addEventListener("click", () => {
+        brandRotationDeg = (brandRotationDeg + 90) % 360;
+        document.getElementById("brand-donut-box").style.transform = `rotate(${brandRotationDeg}deg)`;
+        document.querySelector("#brand-donut-box .donut-center").style.transform = `rotate(-${brandRotationDeg}deg)`;
+      });
+
+      document.getElementById("rotate-leads-line").addEventListener("click", () => {
+        const order = ["line", "bar", "horizontalBar"];
+        leadsChartMode = order[(order.indexOf(leadsChartMode) + 1) % order.length];
+        renderAll();
+      });
+
+      document.getElementById("rotate-spend-line").addEventListener("click", () => {
+        const order = ["line", "bar", "horizontalBar"];
+        spendChartMode = order[(order.indexOf(spendChartMode) + 1) % order.length];
+        renderAll();
+      });
+
       document.getElementById("brand-filter").addEventListener("change", () => {
-        const bf = document.getElementById("brand-filter").value;
-        if (["Jetour", "Karry", "Rely"].includes(bf) && currentAccountScope === "Motoria") {
-          currentAccountScope = "Jetour";
-          document.querySelectorAll(".scope-btn").forEach(b => {
-            b.classList.toggle("active", b.dataset.scope === "Jetour");
-          });
-        }
         populateCampaignFilter();
         renderAll();
       });
 
+      document.getElementById("granularity-filter").addEventListener("change", renderAll);
       document.getElementById("origin-filter").addEventListener("change", renderAll);
       document.getElementById("month-filter").addEventListener("change", renderAll);
       document.getElementById("campaign-filter").addEventListener("change", renderAll);
@@ -569,12 +636,37 @@
       if (months.length > 0) sel.value = months[months.length - 1];
     }
 
+    function populateBrandFilter() {
+      const sel = document.getElementById("brand-filter");
+      const prev = sel.value;
+
+      const campsInAccount = getEnrichedCampaigns().filter(
+        c => currentAccount === "Juntos" || c.accountGroup === currentAccount
+      );
+      const foundBrands = [...new Set(campsInAccount.map(c => c.pacedBrand).filter(Boolean))];
+      const preferredOrder = ["Jetour", "Karry", "Rely", "Motoria"];
+      foundBrands.sort((a, b) => {
+        const ia = preferredOrder.indexOf(a);
+        const ib = preferredOrder.indexOf(b);
+        if (ia !== -1 && ib !== -1) return ia - ib;
+        if (ia !== -1) return -1;
+        if (ib !== -1) return 1;
+        return a.localeCompare(b);
+      });
+
+      sel.innerHTML = `<option value="ALL">Todas</option>` +
+        foundBrands.map(b => `<option value="${b}">${b}</option>`).join("");
+
+      if ([...sel.options].some(o => o.value === prev)) sel.value = prev;
+      else sel.value = "ALL";
+    }
+
     function populateCampaignFilter() {
       const sel = document.getElementById("campaign-filter");
       const brandFilter = document.getElementById("brand-filter").value;
       const prev = sel.value;
 
-      const scopeLbl = brandFilter !== "ALL" ? brandFilter : currentAccountScope;
+      const scopeLbl = brandFilter !== "ALL" ? brandFilter : currentAccount;
       sel.innerHTML = `<option value="ALL">Todas las campañas (${scopeLbl})</option>`;
 
       getEnrichedCampaigns()
@@ -582,7 +674,7 @@
         .forEach(c => {
           const opt = document.createElement("option");
           opt.value = c.campaign_id;
-          opt.textContent = `[${c.resolvedBrand}] ${c.campaign_name}`;
+          opt.textContent = `[${c.pacedBrand}] ${c.campaign_name}`;
           sel.appendChild(opt);
         });
 
@@ -616,7 +708,75 @@
       return Object.values(byDate).sort((a, b) => a.fecha.localeCompare(b.fecha));
     }
 
-    function getMonthlyAlignedData(selectedYM, origin, brandFilter) {
+    function buildPeriodSeries(dayMap, cutoffDay, granularity, isCurrentMonth) {
+      if (granularity === "DAY") {
+        const labels = Array.from({ length: 31 }, (_, i) => i + 1);
+        const countArr = labels.map(d => {
+          if (isCurrentMonth && d > cutoffDay) return null;
+          return dayMap[d] !== undefined ? dayMap[d].count : null;
+        });
+        const spendArr = labels.map(d => {
+          if (isCurrentMonth && d > cutoffDay) return null;
+          return dayMap[d] !== undefined ? dayMap[d].spend : null;
+        });
+        return { labels, countArr, spendArr, axisTitle: "Día del Mes" };
+      }
+
+      if (granularity === "WEEK") {
+        const weeks = [
+          { label: "Sem 1 (1–7)", from: 1, to: 7 },
+          { label: "Sem 2 (8–14)", from: 8, to: 14 },
+          { label: "Sem 3 (15–21)", from: 15, to: 21 },
+          { label: "Sem 4 (22–28)", from: 22, to: 28 },
+          { label: "Sem 5 (29–31)", from: 29, to: 31 }
+        ];
+        const countArr = [];
+        const spendArr = [];
+
+        weeks.forEach(w => {
+          if (isCurrentMonth && w.from > cutoffDay) {
+            countArr.push(null);
+            spendArr.push(null);
+            return;
+          }
+          const maxD = isCurrentMonth ? Math.min(w.to, cutoffDay) : w.to;
+          let cSum = 0, sSum = 0, hasAny = false;
+          for (let d = w.from; d <= maxD; d++) {
+            if (dayMap[d] !== undefined) {
+              cSum += dayMap[d].count;
+              sSum += dayMap[d].spend;
+              hasAny = true;
+            }
+          }
+          countArr.push(hasAny ? cSum : (isCurrentMonth ? 0 : null));
+          spendArr.push(hasAny ? Number(sSum.toFixed(2)) : (isCurrentMonth ? 0 : null));
+        });
+
+        return {
+          labels: weeks.map(w => w.label),
+          countArr,
+          spendArr,
+          axisTitle: "Semana del Mes"
+        };
+      }
+
+      // MONTH (acumulado hasta día de corte)
+      let cTotal = 0, sTotal = 0;
+      for (let d = 1; d <= cutoffDay; d++) {
+        if (dayMap[d] !== undefined) {
+          cTotal += dayMap[d].count;
+          sTotal += dayMap[d].spend;
+        }
+      }
+      return {
+        labels: [`Días 1–${cutoffDay}`],
+        countArr: [cTotal],
+        spendArr: [Number(sTotal.toFixed(2))],
+        axisTitle: "Periodo Mensual"
+      };
+    }
+
+    function getMonthlyAlignedData(selectedYM, origin, brandFilter, granularity) {
       const prevYM = getPrevMonthYM(selectedYM);
       const rows = getActiveDailyRows(origin, brandFilter);
 
@@ -638,12 +798,12 @@
       });
 
       const cutoffDay = getCutoffDay(selectedYM);
-      const days = Array.from({ length: 31 }, (_, i) => i + 1);
-      const curCountArr = days.map(d => (d <= cutoffDay && curMap[d] !== undefined) ? curMap[d].count : null);
-      const prevCountArr = days.map(d => (prevMap[d] !== undefined) ? prevMap[d].count : null);
+      const curSeries = buildPeriodSeries(curMap, cutoffDay, granularity, true);
+      const prevSeries = buildPeriodSeries(prevMap, cutoffDay, granularity, false);
 
-      const curSpendArr = days.map(d => (d <= cutoffDay && curMap[d] !== undefined) ? curMap[d].spend : null);
-      const prevSpendArr = days.map(d => (prevMap[d] !== undefined) ? prevMap[d].spend : null);
+      const dayLabels = Array.from({ length: 31 }, (_, i) => i + 1);
+      const curDayLeadsArr = dayLabels.map(d => (d <= cutoffDay && curMap[d] !== undefined) ? curMap[d].count : null);
+      const prevDayLeadsArr = dayLabels.map(d => (prevMap[d] !== undefined) ? prevMap[d].count : null);
 
       let mtdCur = 0, mtdPrev = 0;
       let mtdWaCur = 0, mtdFormCur = 0, mtdOtherCur = 0;
@@ -663,19 +823,23 @@
         }
       }
 
-      const activeScopeLabel = brandFilter !== "ALL" ? brandFilter : currentAccountScope;
+      const activeScopeLabel = brandFilter !== "ALL" ? brandFilter : currentAccount;
 
       return {
         selectedYM,
         prevYM,
         origin,
+        granularity,
         activeScopeLabel,
         cutoffDay,
-        days,
-        curCountArr,
-        prevCountArr,
-        curSpendArr,
-        prevSpendArr,
+        labels: curSeries.labels,
+        axisTitle: curSeries.axisTitle,
+        curCountArr: curSeries.countArr,
+        prevCountArr: prevSeries.countArr,
+        curSpendArr: curSeries.spendArr,
+        prevSpendArr: prevSeries.spendArr,
+        curDayLeadsArr,
+        prevDayLeadsArr,
         mtdCur,
         mtdPrev,
         mtdWaCur,
@@ -699,8 +863,8 @@
         ? formatVarBadge(calcVar(cplCur, cplPrev), true, "inverse")
         : { text: "Sin base previa", cls: "" };
 
-      const lastDayCur = aligned.curCountArr[aligned.cutoffDay - 1] ?? 0;
-      const lastDayPrev = aligned.prevCountArr[aligned.cutoffDay - 1] ?? 0;
+      const lastDayCur = aligned.curDayLeadsArr[aligned.cutoffDay - 1] ?? 0;
+      const lastDayPrev = aligned.prevDayLeadsArr[aligned.cutoffDay - 1] ?? 0;
       const vUltDia = formatVarBadge(calcVar(lastDayCur, lastDayPrev), false, "positive");
 
       const mixSub = aligned.origin === "ALL"
@@ -840,17 +1004,15 @@
       let waLeads = 0, formLeads = 0, otherLeads = 0;
       let waSpend = 0, formSpend = 0, otherSpend = 0;
 
-      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
-      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
+      const brandLeadsMap = {};
+      const brandSpendMap = {};
 
       getEnrichedCampaigns().forEach(c => {
         if (campId !== "ALL" && c.campaign_id !== campId) return;
-        const b = c.resolvedBrand;
+        const b = c.pacedBrand;
 
         let campMonthLeads = 0;
         let campMonthSpend = 0;
-        let campWaLeads = 0;
-        let campFormLeads = 0;
 
         (c.historial_diario || []).forEach(h => {
           const ym = h.fecha.slice(0, 7);
@@ -858,8 +1020,6 @@
           if (ym === selectedYM && d <= cutoffDay) {
             const ch = getRowChannels(h);
             const sp = Number(h.spend || 0);
-            campWaLeads += ch.wa;
-            campFormLeads += ch.form;
             campMonthLeads += ch.total;
             campMonthSpend += sp;
 
@@ -879,7 +1039,7 @@
           }
         });
 
-        if (currentAccountScope === "Juntos" || c.accountKey === currentAccountScope) {
+        if (currentAccount === "Juntos" || c.accountGroup === currentAccount) {
           brandLeadsMap[b] = (brandLeadsMap[b] || 0) + campMonthLeads;
           brandSpendMap[b] = (brandSpendMap[b] || 0) + campMonthSpend;
         }
@@ -929,17 +1089,23 @@
         Motoria: "#38bdf8"
       };
 
-      const brandOrder = currentAccountScope === "Motoria"
-        ? ["Motoria"]
-        : ["Jetour", "Karry", "Rely", "Motoria"];
+      const availableBrands = Object.keys(brandLeadsMap).filter(
+        b => (brandLeadsMap[b] || 0) > 0 || (brandSpendMap[b] || 0) > 0 || ["Jetour", "Karry", "Rely", "Motoria"].includes(b)
+      );
 
-      const brandItems = brandOrder.map(b => ({
+      const orderedBrands = [...new Set(["Jetour", "Karry", "Rely", "Motoria", ...availableBrands])].filter(b => {
+        if (currentAccount === "Jetour") return b !== "Motoria" || (brandLeadsMap[b] || 0) > 0;
+        if (currentAccount === "Motoria") return b === "Motoria" || (brandLeadsMap[b] || 0) > 0;
+        return true;
+      });
+
+      const brandItems = orderedBrands.map((b, idx) => ({
         key: b,
         label: b,
         value: brandMetric === "SPEND"
           ? Number((brandSpendMap[b] || 0).toFixed(2))
           : (brandLeadsMap[b] || 0),
-        color: brandPalette[b] || "#38bdf8"
+        color: brandPalette[b] || ["#38bdf8", "#f97316", "#a855f7", "#22c55e"][idx % 4]
       }));
 
       brandDonutChart = buildDonutWidget({
@@ -953,25 +1119,82 @@
         selectedKey: brandFilter !== "ALL" ? brandFilter : null,
         onSelectKey: (key) => {
           const bfSel = document.getElementById("brand-filter");
-          if (key === "Motoria") {
-            const nextScope = currentAccountScope === "Motoria" ? "Juntos" : "Motoria";
-            currentAccountScope = nextScope;
-            bfSel.value = "ALL";
-            document.querySelectorAll(".scope-btn").forEach(b => {
-              b.classList.toggle("active", b.dataset.scope === nextScope);
-            });
-          } else {
-            const nextBrand = bfSel.value === key ? "ALL" : key;
-            bfSel.value = nextBrand;
-            if (nextBrand !== "ALL" && currentAccountScope === "Motoria") {
-              currentAccountScope = "Jetour";
-              document.querySelectorAll(".scope-btn").forEach(b => {
-                b.classList.toggle("active", b.dataset.scope === "Jetour");
-              });
+          if ([...bfSel.options].some(o => o.value === key)) {
+            bfSel.value = bfSel.value === key ? "ALL" : key;
+            populateCampaignFilter();
+            renderAll();
+          }
+        }
+      });
+    }
+
+    function buildSeriesChart(existingChart, canvasId, labels, curData, prevData, curLabel, prevLabel, axisTitle, isMoney, mode) {
+      if (existingChart) existingChart.destroy();
+      const ctx = document.getElementById(canvasId).getContext("2d");
+
+      const isHorizontal = mode === "horizontalBar";
+      const chartType = mode === "line" ? "line" : "bar";
+
+      const dsCur = chartType === "line"
+        ? {
+            label: curLabel,
+            data: curData,
+            borderColor: isMoney ? "#38bdf8" : "#16a34a",
+            backgroundColor: isMoney ? "#38bdf8" : "#16a34a",
+            borderWidth: 2.5,
+            pointRadius: 3.5,
+            tension: 0.15,
+            spanGaps: false
+          }
+        : {
+            label: curLabel,
+            data: curData,
+            backgroundColor: isMoney ? "#38bdf8" : "#16a34a",
+            borderRadius: 5
+          };
+
+      const dsPrev = chartType === "line"
+        ? {
+            label: prevLabel,
+            data: prevData,
+            borderColor: isMoney ? "#7dd3fc" : "#86efac",
+            backgroundColor: isMoney ? "#7dd3fc" : "#86efac",
+            borderWidth: 2,
+            borderDash: [6, 5],
+            pointRadius: 3,
+            tension: 0.15,
+            spanGaps: false
+          }
+        : {
+            label: prevLabel,
+            data: prevData,
+            backgroundColor: isMoney ? "rgba(125, 211, 252, 0.45)" : "rgba(134, 239, 172, 0.45)",
+            borderRadius: 5
+          };
+
+      return new Chart(ctx, {
+        type: chartType,
+        data: { labels, datasets: [dsCur, dsPrev] },
+        options: {
+          indexAxis: isHorizontal ? "y" : "x",
+          responsive: true,
+          maintainAspectRatio: false,
+          interaction: { mode: "index", intersect: false },
+          plugins: { legend: { labels: { color: "#e2e8f0" } } },
+          scales: {
+            x: {
+              beginAtZero: isHorizontal,
+              title: { display: true, text: isHorizontal ? (isMoney ? "Gasto (USD)" : "Cantidad") : axisTitle, color: "#94a3b8" },
+              ticks: { color: "#94a3b8" },
+              grid: { color: "rgba(148,163,184,0.10)" }
+            },
+            y: {
+              beginAtZero: !isHorizontal,
+              title: { display: true, text: isHorizontal ? axisTitle : (isMoney ? "Gasto (USD)" : "Cantidad"), color: "#94a3b8" },
+              ticks: { color: "#94a3b8" },
+              grid: { color: "rgba(148,163,184,0.10)" }
             }
           }
-          populateCampaignFilter();
-          renderAll();
         }
       });
     }
@@ -980,111 +1203,24 @@
       const curLabel = `${labelMonth(aligned.selectedYM)} (Actual)`;
       const prevLabel = `${labelMonth(aligned.prevYM)} (Mes pasado)`;
       const oLbl = originLabel(aligned.origin);
+      const granLbl = aligned.granularity === "WEEK" ? "Semana del Mes" : (aligned.granularity === "MONTH" ? "Acumulado" : "Día del Mes (1 al 31)");
 
       document.getElementById("leads-chart-title").textContent =
-        `Comparativa Diaria (${oLbl}) — Día del Mes (1 al 31)`;
-      document.getElementById("leads-chart-hint").textContent = `${curLabel} vs ${prevLabel}`;
-      document.getElementById("spend-chart-hint").textContent = `${curLabel} vs ${prevLabel}`;
+        `Comparativa (${oLbl}) — ${granLbl}`;
+      document.getElementById("leads-chart-hint").textContent = `${curLabel} vs ${prevLabel} · Modo: ${leadsChartMode}`;
+      document.getElementById("spend-chart-hint").textContent = `${curLabel} vs ${prevLabel} · Modo: ${spendChartMode}`;
 
-      if (leadsChart) leadsChart.destroy();
-      leadsChart = new Chart(document.getElementById("leadsDayOfMonthChart"), {
-        type: "line",
-        data: {
-          labels: aligned.days,
-          datasets: [
-            {
-              label: curLabel,
-              data: aligned.curCountArr,
-              borderColor: "#16a34a",
-              backgroundColor: "#16a34a",
-              borderWidth: 2.5,
-              pointRadius: 3.5,
-              tension: 0.15,
-              spanGaps: false
-            },
-            {
-              label: prevLabel,
-              data: aligned.prevCountArr,
-              borderColor: "#86efac",
-              backgroundColor: "#86efac",
-              borderWidth: 2,
-              borderDash: [6, 5],
-              pointRadius: 3,
-              tension: 0.15,
-              spanGaps: false
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: "index", intersect: false },
-          plugins: { legend: { labels: { color: "#e2e8f0" } } },
-          scales: {
-            x: {
-              title: { display: true, text: "Día del Mes", color: "#94a3b8" },
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            },
-            y: {
-              beginAtZero: true,
-              title: { display: true, text: oLbl, color: "#94a3b8" },
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            }
-          }
-        }
-      });
+      leadsChart = buildSeriesChart(
+        leadsChart, "leadsDayOfMonthChart",
+        aligned.labels, aligned.curCountArr, aligned.prevCountArr,
+        curLabel, prevLabel, aligned.axisTitle, false, leadsChartMode
+      );
 
-      if (spendChart) spendChart.destroy();
-      spendChart = new Chart(document.getElementById("spendDayOfMonthChart"), {
-        type: "line",
-        data: {
-          labels: aligned.days,
-          datasets: [
-            {
-              label: curLabel,
-              data: aligned.curSpendArr,
-              borderColor: "#38bdf8",
-              backgroundColor: "#38bdf8",
-              borderWidth: 2.5,
-              pointRadius: 3.5,
-              tension: 0.15,
-              spanGaps: false
-            },
-            {
-              label: prevLabel,
-              data: aligned.prevSpendArr,
-              borderColor: "#7dd3fc",
-              backgroundColor: "#7dd3fc",
-              borderWidth: 2,
-              borderDash: [6, 5],
-              pointRadius: 3,
-              tension: 0.15,
-              spanGaps: false
-            }
-          ]
-        },
-        options: {
-          responsive: true,
-          maintainAspectRatio: false,
-          interaction: { mode: "index", intersect: false },
-          plugins: { legend: { labels: { color: "#e2e8f0" } } },
-          scales: {
-            x: {
-              title: { display: true, text: "Día del Mes", color: "#94a3b8" },
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            },
-            y: {
-              beginAtZero: true,
-              title: { display: true, text: "Gasto Diario (USD)", color: "#94a3b8" },
-              ticks: { color: "#94a3b8" },
-              grid: { color: "rgba(148,163,184,0.10)" }
-            }
-          }
-        }
-      });
+      spendChart = buildSeriesChart(
+        spendChart, "spendDayOfMonthChart",
+        aligned.labels, aligned.curSpendArr, aligned.prevSpendArr,
+        curLabel, prevLabel, aligned.axisTitle, true, spendChartMode
+      );
     }
 
     function brandBadgeClass(brand) {
@@ -1107,7 +1243,7 @@
       const brandTxt = brandFilter === "ALL" ? "Todas" : brandFilter;
 
       document.getElementById("table-subtitle").textContent =
-        `Cuenta: ${currentAccountScope} · ${originLabel(origin)} · Marca: ${brandTxt} · Días 1–${cutoffDay} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
+        `Cuenta: ${currentAccount} · ${originLabel(origin)} · Marca: ${brandTxt} · Días 1–${cutoffDay} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
 
       const rows = getEnrichedCampaigns().filter(c => {
         if (!matchesAccountAndBrand(c, brandFilter)) return false;
@@ -1117,7 +1253,7 @@
       });
 
       tbody.innerHTML = rows.map(c => {
-        const badgeCls = brandBadgeClass(c.resolvedBrand);
+        const badgeCls = brandBadgeClass(c.pacedBrand);
         let curWa = 0, curForm = 0, curOther = 0, curFiltered = 0, prevFiltered = 0;
         let curSpend = 0, prevSpend = 0;
 
@@ -1150,7 +1286,7 @@
 
         return `
           <tr>
-            <td><span class="badge ${badgeCls}">${c.resolvedBrand}</span></td>
+            <td><span class="badge ${badgeCls}">${c.pacedBrand}</span></td>
             <td class="camp-name" title="${c.campaign_name}">${c.campaign_name}</td>
             <td>${c.effective_status || "-"}</td>
             <td class="num">${presupTxt}</td>
@@ -1172,7 +1308,8 @@
       const selectedYM = document.getElementById("month-filter").value;
       const origin = document.getElementById("origin-filter").value;
       const brandFilter = document.getElementById("brand-filter").value;
-      const aligned = getMonthlyAlignedData(selectedYM, origin, brandFilter);
+      const granularity = document.getElementById("granularity-filter").value;
+      const aligned = getMonthlyAlignedData(selectedYM, origin, brandFilter, granularity);
       renderKPIs(aligned);
       renderDonuts();
       renderLineCharts(aligned);
