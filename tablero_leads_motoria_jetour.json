@@ -2,7 +2,7 @@
   "metadata": {
     "since": "2026-08-01",
     "until": "2026-12-10",
-    "fecha_referencia": "2026-12-09",
+    "fecha_referencia": "2026-12-10",
     "generated_at": "2026-12-10",
     "meses_disponibles": [
       "2026-09",
@@ -245,70 +245,70 @@
       "Juntos": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 9,
-        "gasto_actual": 2438.22,
-        "gasto_mes_pasado": 2282.73,
+        "dias_comparados": 10,
+        "gasto_actual": 2462.97,
+        "gasto_mes_pasado": 2564.76,
         "var_gasto": {
-          "abs": 155.49,
-          "pct": 6.8
+          "abs": -101.79,
+          "pct": -4.0
         },
-        "leads_actual": 452,
-        "leads_mes_pasado": 621,
+        "leads_actual": 457,
+        "leads_mes_pasado": 665,
         "var_leads": {
-          "abs": -169,
-          "pct": -27.2
+          "abs": -208,
+          "pct": -31.3
         },
         "cpl_actual": 5.39,
-        "cpl_mes_pasado": 3.68,
+        "cpl_mes_pasado": 3.86,
         "var_cpl": {
-          "abs": 1.71,
-          "pct": 46.5
+          "abs": 1.53,
+          "pct": 39.6
         }
       },
       "Motoria": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 9,
-        "gasto_actual": 1290.55,
-        "gasto_mes_pasado": 1549.45,
+        "dias_comparados": 10,
+        "gasto_actual": 1305.31,
+        "gasto_mes_pasado": 1728.3,
         "var_gasto": {
-          "abs": -258.9,
-          "pct": -16.7
+          "abs": -422.99,
+          "pct": -24.5
         },
-        "leads_actual": 242,
-        "leads_mes_pasado": 392,
+        "leads_actual": 246,
+        "leads_mes_pasado": 420,
         "var_leads": {
-          "abs": -150,
-          "pct": -38.3
+          "abs": -174,
+          "pct": -41.4
         },
-        "cpl_actual": 5.33,
-        "cpl_mes_pasado": 3.95,
+        "cpl_actual": 5.31,
+        "cpl_mes_pasado": 4.12,
         "var_cpl": {
-          "abs": 1.38,
-          "pct": 34.9
+          "abs": 1.19,
+          "pct": 28.9
         }
       },
       "Jetour": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 9,
-        "gasto_actual": 1147.67,
-        "gasto_mes_pasado": 733.28,
+        "dias_comparados": 10,
+        "gasto_actual": 1157.66,
+        "gasto_mes_pasado": 836.46,
         "var_gasto": {
-          "abs": 414.39,
-          "pct": 56.5
+          "abs": 321.2,
+          "pct": 38.4
         },
-        "leads_actual": 210,
-        "leads_mes_pasado": 229,
+        "leads_actual": 211,
+        "leads_mes_pasado": 245,
         "var_leads": {
-          "abs": -19,
-          "pct": -8.3
+          "abs": -34,
+          "pct": -13.9
         },
-        "cpl_actual": 5.47,
-        "cpl_mes_pasado": 3.2,
+        "cpl_actual": 5.49,
+        "cpl_mes_pasado": 3.41,
         "var_cpl": {
-          "abs": 2.27,
-          "pct": 70.9
+          "abs": 2.08,
+          "pct": 61.0
         }
       }
     }
@@ -3027,10 +3027,10 @@
       "fecha": "2026-12-08",
       "scope": "Juntos",
       "leads": 50,
-      "spend": 257.65,
+      "spend": 257.68,
       "cpl_diario": 5.15,
       "promedio_movil_7d": 51.0,
-      "impressions": 71465,
+      "impressions": 71468,
       "clicks": 1428,
       "fecha_mes_pasado": "2026-11-08",
       "leads_mes_pasado": 59,
@@ -3040,29 +3040,50 @@
       },
       "spend_mes_pasado": 295.67,
       "var_spend_vs_mes_pasado": {
-        "abs": -38.02,
-        "pct": -12.9
+        "abs": -37.99,
+        "pct": -12.8
       }
     },
     {
       "fecha": "2026-12-09",
       "scope": "Juntos",
-      "leads": 43,
-      "spend": 247.89,
-      "cpl_diario": 5.76,
-      "promedio_movil_7d": 50.29,
-      "impressions": 67329,
-      "clicks": 1341,
+      "leads": 48,
+      "spend": 271.89,
+      "cpl_diario": 5.66,
+      "promedio_movil_7d": 51.0,
+      "impressions": 73912,
+      "clicks": 1490,
       "fecha_mes_pasado": "2026-11-09",
       "leads_mes_pasado": 64,
       "var_leads_vs_mes_pasado": {
-        "abs": -21,
-        "pct": -32.8
+        "abs": -16,
+        "pct": -25.0
       },
       "spend_mes_pasado": 230.62,
       "var_spend_vs_mes_pasado": {
-        "abs": 17.27,
-        "pct": 7.5
+        "abs": 41.27,
+        "pct": 17.9
+      }
+    },
+    {
+      "fecha": "2026-12-10",
+      "scope": "Juntos",
+      "leads": 0,
+      "spend": 0.72,
+      "cpl_diario": null,
+      "promedio_movil_7d": 43.14,
+      "impressions": 176,
+      "clicks": 5,
+      "fecha_mes_pasado": "2026-11-10",
+      "leads_mes_pasado": 44,
+      "var_leads_vs_mes_pasado": {
+        "abs": -44,
+        "pct": -100.0
+      },
+      "spend_mes_pasado": 282.03,
+      "var_spend_vs_mes_pasado": {
+        "abs": -281.31,
+        "pct": -99.7
       }
     },
     {
@@ -5798,22 +5819,43 @@
     {
       "fecha": "2026-12-09",
       "scope": "Motoria",
-      "leads": 24,
-      "spend": 137.52,
-      "cpl_diario": 5.73,
-      "promedio_movil_7d": 26.0,
-      "impressions": 34138,
-      "clicks": 795,
+      "leads": 28,
+      "spend": 152.01,
+      "cpl_diario": 5.43,
+      "promedio_movil_7d": 26.57,
+      "impressions": 38206,
+      "clicks": 904,
       "fecha_mes_pasado": "2026-11-09",
       "leads_mes_pasado": 36,
       "var_leads_vs_mes_pasado": {
-        "abs": -12,
-        "pct": -33.3
+        "abs": -8,
+        "pct": -22.2
       },
       "spend_mes_pasado": 151.52,
       "var_spend_vs_mes_pasado": {
-        "abs": -14.0,
-        "pct": -9.2
+        "abs": 0.49,
+        "pct": 0.3
+      }
+    },
+    {
+      "fecha": "2026-12-10",
+      "scope": "Motoria",
+      "leads": 0,
+      "spend": 0.27,
+      "cpl_diario": null,
+      "promedio_movil_7d": 23.43,
+      "impressions": 21,
+      "clicks": 1,
+      "fecha_mes_pasado": "2026-11-10",
+      "leads_mes_pasado": 28,
+      "var_leads_vs_mes_pasado": {
+        "abs": -28,
+        "pct": -100.0
+      },
+      "spend_mes_pasado": 178.85,
+      "var_spend_vs_mes_pasado": {
+        "abs": -178.58,
+        "pct": -99.8
       }
     },
     {
@@ -8529,10 +8571,10 @@
       "fecha": "2026-12-08",
       "scope": "Jetour",
       "leads": 18,
-      "spend": 109.18,
+      "spend": 109.21,
       "cpl_diario": 6.07,
       "promedio_movil_7d": 24.29,
-      "impressions": 35017,
+      "impressions": 35020,
       "clicks": 511,
       "fecha_mes_pasado": "2026-11-08",
       "leads_mes_pasado": 25,
@@ -8542,29 +8584,50 @@
       },
       "spend_mes_pasado": 95.16,
       "var_spend_vs_mes_pasado": {
-        "abs": 14.02,
-        "pct": 14.7
+        "abs": 14.05,
+        "pct": 14.8
       }
     },
     {
       "fecha": "2026-12-09",
       "scope": "Jetour",
-      "leads": 19,
-      "spend": 110.37,
-      "cpl_diario": 5.81,
-      "promedio_movil_7d": 24.29,
-      "impressions": 33191,
-      "clicks": 546,
+      "leads": 20,
+      "spend": 119.88,
+      "cpl_diario": 5.99,
+      "promedio_movil_7d": 24.43,
+      "impressions": 35706,
+      "clicks": 586,
       "fecha_mes_pasado": "2026-11-09",
       "leads_mes_pasado": 28,
       "var_leads_vs_mes_pasado": {
-        "abs": -9,
-        "pct": -32.1
+        "abs": -8,
+        "pct": -28.6
       },
       "spend_mes_pasado": 79.1,
       "var_spend_vs_mes_pasado": {
-        "abs": 31.27,
-        "pct": 39.5
+        "abs": 40.78,
+        "pct": 51.6
+      }
+    },
+    {
+      "fecha": "2026-12-10",
+      "scope": "Jetour",
+      "leads": 0,
+      "spend": 0.45,
+      "cpl_diario": null,
+      "promedio_movil_7d": 19.71,
+      "impressions": 155,
+      "clicks": 4,
+      "fecha_mes_pasado": "2026-11-10",
+      "leads_mes_pasado": 16,
+      "var_leads_vs_mes_pasado": {
+        "abs": -16,
+        "pct": -100.0
+      },
+      "spend_mes_pasado": 103.18,
+      "var_spend_vs_mes_pasado": {
+        "abs": -102.73,
+        "pct": -99.6
       }
     }
   ],
@@ -8577,8 +8640,8 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 4029,
-      "total_spend": 15694.83,
+      "total_leads": 4030,
+      "total_spend": 15704.82,
       "cpl_promedio": 3.9,
       "historial_diario": [
         {
@@ -9616,18 +9679,26 @@
         {
           "fecha": "2026-12-08",
           "leads": 18,
-          "spend": 109.18,
+          "spend": 109.21,
           "cpl": 6.07,
-          "impressions": 35017,
+          "impressions": 35020,
           "clicks": 511
         },
         {
           "fecha": "2026-12-09",
-          "leads": 19,
-          "spend": 110.37,
-          "cpl": 5.81,
-          "impressions": 33191,
-          "clicks": 546
+          "leads": 20,
+          "spend": 119.88,
+          "cpl": 5.99,
+          "impressions": 35706,
+          "clicks": 586
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.45,
+          "cpl": null,
+          "impressions": 155,
+          "clicks": 4
         }
       ]
     },
@@ -10690,6 +10761,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -10702,7 +10781,7 @@
       "daily_budget": null,
       "lifetime_budget": null,
       "total_leads": 739,
-      "total_spend": 2668.6,
+      "total_spend": 2671.32,
       "cpl_promedio": 3.61,
       "historial_diario": [
         {
@@ -11748,10 +11827,18 @@
         {
           "fecha": "2026-12-09",
           "leads": 2,
-          "spend": 26.46,
-          "cpl": 13.23,
-          "impressions": 5995,
-          "clicks": 134
+          "spend": 29.18,
+          "cpl": 14.59,
+          "impressions": 6656,
+          "clicks": 152
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -11763,9 +11850,9 @@
       "effective_status": "ACTIVE",
       "daily_budget": 30.0,
       "lifetime_budget": null,
-      "total_leads": 620,
-      "total_spend": 2009.89,
-      "cpl_promedio": 3.24,
+      "total_leads": 623,
+      "total_spend": 2012.13,
+      "cpl_promedio": 3.23,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -12809,11 +12896,19 @@
         },
         {
           "fecha": "2026-12-09",
-          "leads": 13,
-          "spend": 24.31,
-          "cpl": 1.87,
-          "impressions": 7291,
-          "clicks": 250
+          "leads": 16,
+          "spend": 26.55,
+          "cpl": 1.66,
+          "impressions": 8104,
+          "clicks": 272
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -12826,7 +12921,7 @@
       "daily_budget": null,
       "lifetime_budget": null,
       "total_leads": 570,
-      "total_spend": 2118.74,
+      "total_spend": 2121.88,
       "cpl_promedio": 3.72,
       "historial_diario": [
         {
@@ -13872,10 +13967,18 @@
         {
           "fecha": "2026-12-09",
           "leads": 3,
-          "spend": 17.53,
-          "cpl": 5.84,
-          "impressions": 5284,
-          "clicks": 149
+          "spend": 20.67,
+          "cpl": 6.89,
+          "impressions": 6304,
+          "clicks": 190
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -14938,6 +15041,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -14950,7 +15061,7 @@
       "daily_budget": 30.0,
       "lifetime_budget": null,
       "total_leads": 378,
-      "total_spend": 1514.01,
+      "total_spend": 1516.54,
       "cpl_promedio": 4.01,
       "historial_diario": [
         {
@@ -15996,10 +16107,18 @@
         {
           "fecha": "2026-12-09",
           "leads": 4,
-          "spend": 28.11,
-          "cpl": 7.03,
-          "impressions": 5639,
-          "clicks": 80
+          "spend": 30.51,
+          "cpl": 7.63,
+          "impressions": 6231,
+          "clicks": 92
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.13,
+          "cpl": null,
+          "impressions": 12,
+          "clicks": 1
         }
       ]
     },
@@ -17057,6 +17176,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -18124,6 +18251,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -19181,6 +19316,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -20248,6 +20391,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -21305,6 +21456,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -22372,6 +22531,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -23429,6 +23596,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -24496,6 +24671,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -25558,6 +25741,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -25569,9 +25760,9 @@
       "effective_status": "ACTIVE",
       "daily_budget": 30.0,
       "lifetime_budget": null,
-      "total_leads": 12,
-      "total_spend": 129.95,
-      "cpl_promedio": 10.83,
+      "total_leads": 13,
+      "total_spend": 133.08,
+      "cpl_promedio": 10.24,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -26615,11 +26806,19 @@
         },
         {
           "fecha": "2026-12-09",
-          "leads": 2,
-          "spend": 23.15,
-          "cpl": 11.57,
-          "impressions": 5243,
-          "clicks": 102
+          "leads": 3,
+          "spend": 26.28,
+          "cpl": 8.76,
+          "impressions": 5874,
+          "clicks": 116
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -27677,6 +27876,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -28744,6 +28951,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -28756,7 +28971,7 @@
       "daily_budget": 20.0,
       "lifetime_budget": null,
       "total_leads": 0,
-      "total_spend": 821.7,
+      "total_spend": 822.7,
       "cpl_promedio": null,
       "historial_diario": [
         {
@@ -29802,10 +30017,18 @@
         {
           "fecha": "2026-12-09",
           "leads": 0,
-          "spend": 17.96,
+          "spend": 18.82,
           "cpl": null,
-          "impressions": 4686,
-          "clicks": 80
+          "impressions": 5037,
+          "clicks": 82
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.14,
+          "cpl": null,
+          "impressions": 9,
+          "clicks": 0
         }
       ]
     },
@@ -30863,6 +31086,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -31930,6 +32161,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -32987,6 +33226,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -34054,6 +34301,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -35111,6 +35366,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -36178,6 +36441,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -37235,6 +37506,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
@@ -38302,6 +38581,14 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -39359,6 +39646,14 @@
         },
         {
           "fecha": "2026-12-09",
+          "leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
           "leads": 0,
           "spend": 0.0,
           "cpl": null,
