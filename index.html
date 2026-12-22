@@ -505,10 +505,13 @@
     const WEEK_RANGES = { W1: [1, 7], W2: [8, 14], W3: [15, 21], W4: [22, 28], W5: [29, 31] };
 
     function detectCanal(c) {
-      const name = String(c.campaign_name || "").toUpperCase();
-      if (Number(c.total_messaging_conversations || 0) > 0) return "WhatsApp";
-      if (/WHATSAPP|\bWA\]|-WA\]|\[SMS\]|MENSAJ/.test(name)) return "WhatsApp";
-      return "Formulario";
+      const name = (String(c.campaign_name || "") + " " + String(c.adset_name || "")).toUpperCase();
+      // El nombre manda: si dice Formulario/Leads es Formulario aunque Meta reporte algún mensaje suelto
+      if (/FORMULARIO|\[LEADS\]|\[FORM/.test(name)) return "Formulario";
+      if (/WHATSAPP|\bWA\]|-WA\]|\[SMS\]|MENSAJ|\[INTERACCI/.test(name)) return "WhatsApp";
+      const msgs = Number(c.total_messaging_conversations || 0);
+      const forms = Number(c.total_leads || c.total_form_leads || 0) - msgs;
+      return msgs > Math.max(forms, 0) ? "WhatsApp" : "Formulario";
     }
 
     function dayPasses(fecha) {
