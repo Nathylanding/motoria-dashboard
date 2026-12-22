@@ -354,6 +354,34 @@
       <div class="panel">
         <div class="panel-head">
           <div>
+            <h2>Distribución por Plataforma (Meta vs TikTok)</h2>
+            <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
+          </div>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-platform-donut" type="button">↻ Rotar</button>
+            <div class="seg-toggle" id="platform-metric-toggle">
+              <button class="seg-btn active" data-metric="LEADS">Leads</button>
+              <button class="seg-btn" data-metric="SPEND">Gasto ($)</button>
+            </div>
+          </div>
+        </div>
+        <div class="donut-layout">
+          <div class="donut-canvas-box" id="platform-donut-box">
+            <canvas id="platformDonutChart"></canvas>
+            <div class="donut-center">
+              <div class="dc-val" id="platform-center-val">0</div>
+              <div class="dc-lbl" id="platform-center-lbl">Leads total</div>
+            </div>
+          </div>
+          <div class="breakdown-list" id="platform-breakdown-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="grid-charts">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
             <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
             <p class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</p>
           </div>
@@ -425,6 +453,9 @@
 
     let channelDonutChart = null;
     let brandDonutChart = null;
+    let platformDonutChart = null;
+    let platformMetric = "LEADS";
+    let platformRotationDeg = 0;
     let leadsChart = null;
     let spendChart = null;
 
@@ -503,7 +534,7 @@
       return `1–${cutoffDay}`;
     }
 
-    function getEnrichedCampaigns() {
+    function getEnrichedCampaigns(ignorePlatform = false) {
       const platSel = document.getElementById("platform-filter")?.value || "ALL";
       const filterDays = (document.getElementById("day-filter")?.value || "ALL") !== "ALL"
         || (document.getElementById("week-filter")?.value || "ALL") !== "ALL";
@@ -518,7 +549,7 @@
             ? (c.historial_diario || []).filter(h => dayPasses(h.fecha))
             : (c.historial_diario || [])
         }))
-        .filter(c => platSel === "ALL" || c.platform === platSel);
+        .filter(c => ignorePlatform || platSel === "ALL" || c.platform === platSel);
     }
 
     function populateDayFilter() {
@@ -653,6 +684,21 @@
         channelRotationDeg = (channelRotationDeg + 90) % 360;
         document.getElementById("channel-donut-box").style.transform = `rotate(${channelRotationDeg}deg)`;
         document.querySelector("#channel-donut-box .donut-center").style.transform = `rotate(-${channelRotationDeg}deg)`;
+      });
+
+      document.querySelectorAll("#platform-metric-toggle .seg-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll("#platform-metric-toggle .seg-btn").forEach(b => b.classList.remove("active"));
+          btn.classList.add("active");
+          platformMetric = btn.dataset.metric;
+          renderDonuts();
+        });
+      });
+
+      document.getElementById("rotate-platform-donut").addEventListener("click", () => {
+        platformRotationDeg = (platformRotationDeg + 90) % 360;
+        document.getElementById("platform-donut-box").style.transform = `rotate(${platformRotationDeg}deg)`;
+        document.querySelector("#platform-donut-box .donut-center").style.transform = `rotate(-${platformRotationDeg}deg)`;
       });
 
       document.getElementById("rotate-brand-donut").addEventListener("click", () => {
@@ -1185,6 +1231,56 @@
             populateCampaignFilter();
             renderAll();
           }
+        }
+      });
+
+      // ---- Plataforma: Meta vs TikTok (no depende del filtro de plataforma) ----
+      const platLeads = { Meta: 0, TikTok: 0 };
+      const platSpend = { Meta: 0, TikTok: 0 };
+      getEnrichedCampaigns(true).forEach(c => {
+        if (campId !== "ALL" && c.campaign_id !== campId) return;
+        if (!matchesAccountAndBrand(c, brandFilter)) return;
+        const pl = c.platform === "TikTok" ? "TikTok" : "Meta";
+        (c.historial_diario || []).forEach(h => {
+          const ym = h.fecha.slice(0, 7);
+          const d = Number(h.fecha.slice(8, 10));
+          if (ym !== selectedYM || d > cutoffDay) return;
+          const ch = getRowChannels(h);
+          const sp = Number(h.spend || 0);
+          if (origin === "WHATSAPP") {
+            platLeads[pl] += ch.wa;
+            platSpend[pl] += (ch.wa + ch.form) > 0 ? sp * ch.wa / (ch.wa + ch.form) : (c.canal === "WhatsApp" ? sp : 0);
+          } else if (origin === "FORM") {
+            platLeads[pl] += ch.form;
+            platSpend[pl] += (ch.wa + ch.form) > 0 ? sp * ch.form / (ch.wa + ch.form) : (c.canal === "WhatsApp" ? 0 : sp);
+          } else {
+            platLeads[pl] += ch.total;
+            platSpend[pl] += sp;
+          }
+        });
+      });
+      const platSel = document.getElementById("platform-filter").value;
+      const platformItems = [
+        { key: "Meta", label: "Meta", color: "#3b82f6" },
+        { key: "TikTok", label: "TikTok", color: "#ec4899" }
+      ].map(it => ({
+        ...it,
+        value: platformMetric === "SPEND" ? Number(platSpend[it.key].toFixed(2)) : platLeads[it.key]
+      }));
+      platformDonutChart = buildDonutWidget({
+        existingChart: platformDonutChart,
+        canvasId: "platformDonutChart",
+        centerValId: "platform-center-val",
+        centerLblId: "platform-center-lbl",
+        listId: "platform-breakdown-list",
+        items: platformItems,
+        metric: platformMetric,
+        selectedKey: platSel !== "ALL" ? platSel : null,
+        onSelectKey: (key) => {
+          const sel = document.getElementById("platform-filter");
+          sel.value = sel.value === key ? "ALL" : key;
+          populateCampaignFilter();
+          renderAll();
         }
       });
     }
