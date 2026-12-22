@@ -105,6 +105,7 @@ def load_tiktok_rows(since: str, until: str) -> List[Dict[str, Any]]:
                 "platform": "TikTok",
                 "campaign_id": f"tt_{cid}",
                 "campaign_name": str(g(c_cname)).strip(),
+                "marca": detect_marca(str(g(c_cname))),
                 "objective": "TIKTOK",
                 "effective_status": None,
                 "daily_budget": None,
@@ -142,6 +143,8 @@ MSG_ACTION_TYPES = [
 INSIGHT_FIELDS = [
     "campaign_id",
     "campaign_name",
+    "adset_id",
+    "adset_name",
     "objective",
     "date_start",
     "spend",
@@ -205,6 +208,33 @@ def get_campaigns_metadata(
     return meta_map
 
 
+# Marcas del tablero y palabras/modelos que las identifican en el nombre del
+# conjunto de anuncios (o de la campaña si el conjunto no lo dice).
+BRAND_KEYWORDS = [
+    ("Karry", ["KARRY", "K60", "Q22", "Q51", "DOLPHIN"]),
+    ("Rely", ["RELY", "R08"]),
+    ("Jetour", ["JETOUR", "JETOUT", "DASHING", "X50", "X70", "X90", "T1", "T2",
+                "F700", "G700", "TRAVELLER"]),
+]
+
+
+def detect_marca(*names: str) -> str:
+    """Primero el conjunto de anuncios, luego la campaña. Si ninguno nombra marca: 'Sin marca'."""
+    import unicodedata
+    for raw in names:
+        txt = unicodedata.normalize("NFD", raw or "")
+        txt = "".join(ch for ch in txt if unicodedata.category(ch) != "Mn").upper()
+        if not txt:
+            continue
+        for marca, keys in BRAND_KEYWORDS:
+            for k in keys:
+                if re.search(r"(?<![A-Z0-9])" + re.escape(k) + r"(?![A-Z0-9])", txt) or (
+                    len(k) > 3 and k in txt
+                ):
+                    return marca
+    return "Sin marca"
+
+
 def get_daily_insights(
     account_id: str, access_token: str, since: str, until: str
 ) -> List[Dict[str, Any]]:
@@ -214,7 +244,7 @@ def get_daily_insights(
     url = f"https://graph.facebook.com/{API_VERSION}/{act_id}/insights"
     params: Optional[Dict[str, Any]] = {
         "access_token": access_token,
-        "level": "campaign",
+        "level": "adset",
         "fields": ",".join(INSIGHT_FIELDS),
         "time_range": json.dumps({"since": since, "until": until}),
         "time_increment": 1,
@@ -409,6 +439,7 @@ def build_full_dashboard_json(
                         "platform": "Meta",
                         "campaign_id": cid,
                         "campaign_name": r.get("campaign_name"),
+                        "marca": detect_marca(r.get("adset_name"), r.get("campaign_name")),
                         "objective": r.get("objective"),
                         "effective_status": meta.get("effective_status"),
                         "daily_budget": meta.get("daily_budget"),
@@ -549,11 +580,12 @@ def build_full_dashboard_json(
             )
 
     comparacion_campanas: List[Dict[str, Any]] = []
-    for (brand_name, acc_id_g, platform_g, cid, cname, obj, status, d_budget, l_budget), cg in df.groupby(
+    for (brand_name, acc_id_g, platform_g, marca_g, cid, cname, obj, status, d_budget, l_budget), cg in df.groupby(
         [
             "brand",
             "account_id",
             "platform",
+            "marca",
             "campaign_id",
             "campaign_name",
             "objective",
@@ -612,6 +644,7 @@ def build_full_dashboard_json(
                 "brand": brand_name,
                 "account_id": acc_id_g,
                 "platform": platform_g,
+                "marca": marca_g,
                 "campaign_id": cid,
                 "campaign_name": cname,
                 "objective": obj,
