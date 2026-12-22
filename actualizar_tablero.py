@@ -1,6 +1,9 @@
 from datetime import date
+import csv
+import io
 import json
 import os
+import re
 import time
 from typing import Any, Dict, List, Optional
 import pandas as pd
@@ -24,15 +27,116 @@ ACCOUNTS = [
     },
 ]
 
+# Cuentas de TikTok: advertiser_id -> cuenta (Lugar) del tablero.
+# Sus datos se leen de los CSV de la carpeta tiktok/ (reporte de TikTok Ads Manager).
+TIKTOK_ACCOUNTS = {
+    "7639978788721278984": "Motoria",
+}
+
+
+def _norm_header(h: str) -> str:
+    return re.sub(r"\s+", " ", str(h or "").strip().lower())
+
+
+def _num(v: Any) -> float:
+    s = str(v or "").replace("USD", "").replace("$", "").replace("\u00a0", "").strip()
+    if s in ("", "-", "--"):
+        return 0.0
+    if "," in s and "." in s:
+        s = s.replace(".", "").replace(",", ".") if s.rfind(",") > s.rfind(".") else s.replace(",", "")
+    elif "," in s:
+        s = s.replace(",", ".") if len(s.split(",")[-1]) in (1, 2) else s.replace(",", "")
+    try:
+        return float(re.sub(r"[^0-9.\-]", "", s) or 0)
+    except ValueError:
+        return 0.0
+
+
+def load_tiktok_rows(since: str, until: str) -> List[Dict[str, Any]]:
+    """Lee los reportes de TikTok (CSV) guardados en tiktok/ y devuelve filas diarias por campaña."""
+    files = []
+    for root, dirs, fnames in os.walk("."):
+        dirs[:] = [d for d in dirs if not d.startswith(".")]
+        parts = [p.strip().lower() for p in os.path.normpath(root).split(os.sep) if p.strip() not in ("", ".")]
+        if not parts or parts[0] != "tiktok":
+            continue
+        for fn in fnames:
+            if fn.strip().lower().endswith(".csv"):
+                files.append(os.path.join(root, fn))
+    datos: Dict[tuple, Dict[str, Any]] = {}
+    for path in sorted(files, key=lambda r: os.path.basename(r).strip()):
+        with open(path, encoding="utf-8-sig", errors="ignore") as fh:
+            table = list(csv.reader(io.StringIO(fh.read())))
+        hdr_i = next((i for i, r in enumerate(table[:15])
+                      if any("campaign name" in _norm_header(c) for c in r)), None)
+        if hdr_i is None:
+            continue
+        h = [_norm_header(c) for c in table[hdr_i]]
+
+        def col(*names):
+            for n in names:
+                if n in h:
+                    return h.index(n)
+            for n in names:
+                for i, c in enumerate(h):
+                    if n in c:
+                        return i
+            return None
+
+        c_date, c_adv = col("by day", "date"), col("account id", "advertiser id")
+        c_cid, c_cname = col("campaign id"), col("campaign name")
+        c_spend, c_impr = col("spend", "cost"), col("impressions")
+        c_clicks, c_conv = col("clicks (destination)", "clicks"), col("conversions", "results")
+        for r in table[hdr_i + 1:]:
+            def g(c):
+                return r[c] if c is not None and c < len(r) else ""
+            m = re.search(r"(\d{4})-(\d{2})-(\d{2})", str(g(c_date)))
+            adv = re.sub(r"\D", "", str(g(c_adv)))
+            if not m or adv not in TIKTOK_ACCOUNTS:
+                continue
+            fecha = m.group(0)
+            if not (since <= fecha <= until):
+                continue
+            cid = re.sub(r"\D", "", str(g(c_cid))) or str(g(c_cname))
+            datos[(fecha, adv, cid)] = {
+                "fecha": fecha,
+                "brand": TIKTOK_ACCOUNTS[adv],
+                "account_id": adv,
+                "platform": "TikTok",
+                "campaign_id": f"tt_{cid}",
+                "campaign_name": str(g(c_cname)).strip(),
+                "objective": "TIKTOK",
+                "effective_status": None,
+                "daily_budget": None,
+                "lifetime_budget": None,
+                "spend": round(_num(g(c_spend)), 2),
+                "leads": int(round(_num(g(c_conv)))),
+                "cpl": None,
+                "messaging_conversations": 0,
+                "impressions": int(_num(g(c_impr))),
+                "reach": 0,
+                "clicks": int(_num(g(c_clicks))),
+                "ctr": None,
+            }
+    rows = [r for r in datos.values() if r["spend"] or r["leads"] or r["impressions"]]
+    print(f"TikTok desde CSV: {len(rows)} filas")
+    return rows
+
+
 # Evita inflar o duplicar leads entre alias equivalentes de formulario en Meta
 FORM_LEAD_ACTION_PRIORITY = [
     "onsite_conversion.lead_grouped",
     "lead",
+    "onsite_conversion.lead",
 ]
 
+# Conversaciones de WhatsApp / Messenger (mismo criterio que el tablero de Urgentito)
 MSG_ACTION_TYPES = [
     "onsite_conversion.messaging_conversation_started_7d",
+    "onsite_conversion.messaging_conversation_started",
+    "onsite_conversion.total_messaging_connection",
     "messaging_conversation_started_7d",
+    "messaging_conversation_started",
 ]
 
 INSIGHT_FIELDS = [
@@ -147,17 +251,21 @@ def extract_unbiased_leads(actions_list: List[Dict[str, Any]]) -> int:
 
 
 def extract_messages(actions_list: List[Dict[str, Any]]) -> int:
+    """Conversaciones iniciadas por mensaje (WhatsApp/Messenger). Toma el primer tipo
+    disponible en orden de prioridad para no duplicar alias equivalentes."""
     if not actions_list:
         return 0
+    by_type: Dict[str, float] = {}
+    for item in actions_list:
+        atype = item.get("action_type")
+        if atype in MSG_ACTION_TYPES:
+            try:
+                by_type[atype] = max(by_type.get(atype, 0.0), float(item.get("value", 0) or 0))
+            except (ValueError, TypeError):
+                pass
     for key in MSG_ACTION_TYPES:
-        for item in actions_list:
-            if item.get("action_type") == key:
-                try:
-                    val = float(item.get("value", 0) or 0)
-                    if val > 0:
-                        return int(round(val))
-                except (ValueError, TypeError):
-                    pass
+        if by_type.get(key, 0) > 0:
+            return int(round(by_type[key]))
     return 0
 
 
@@ -298,6 +406,7 @@ def build_full_dashboard_json(
                         "fecha": r.get("date_start"),
                         "brand": brand,
                         "account_id": acc_id,
+                        "platform": "Meta",
                         "campaign_id": cid,
                         "campaign_name": r.get("campaign_name"),
                         "objective": r.get("objective"),
@@ -323,6 +432,11 @@ def build_full_dashboard_json(
             accounts_failed.append(
                 {"brand": brand, "account_id": acc_id, "error": str(acc_exc)}
             )
+
+    try:
+        raw_rows.extend(load_tiktok_rows(since, until))
+    except Exception as tt_exc:
+        print(f"Aviso: no se pudieron leer los CSV de TikTok: {tt_exc}")
 
     if not raw_rows:
         raise RuntimeError(
@@ -367,6 +481,7 @@ def build_full_dashboard_json(
             scope_df.groupby(["fecha_dt", "fecha"], as_index=False)
             .agg(
                 leads=("leads", "sum"),
+                messaging_conversations=("messaging_conversations", "sum"),
                 spend=("spend", "sum"),
                 impressions=("impressions", "sum"),
                 clicks=("clicks", "sum"),
@@ -374,10 +489,11 @@ def build_full_dashboard_json(
             .set_index("fecha_dt")
             .reindex(full_date_index)
             .fillna(
-                {"leads": 0, "spend": 0.0, "impressions": 0, "clicks": 0}
+                {"leads": 0, "messaging_conversations": 0, "spend": 0.0, "impressions": 0, "clicks": 0}
             )
         )
         g["fecha_dt"] = g.index
+        g["messaging_conversations"] = g["messaging_conversations"].astype(int)
         g["fecha"] = g.index.strftime("%Y-%m-%d")
         g["leads"] = g["leads"].astype(int)
         g["spend"] = g["spend"].round(2)
@@ -409,6 +525,7 @@ def build_full_dashboard_json(
                     "fecha": f_str,
                     "scope": scope_name,
                     "leads": cur_l,
+                    "messaging_conversations": int(r["messaging_conversations"]),
                     "spend": cur_s,
                     "cpl_diario": (
                         round(cur_s / cur_l, 2) if cur_l > 0 else None
@@ -432,9 +549,11 @@ def build_full_dashboard_json(
             )
 
     comparacion_campanas: List[Dict[str, Any]] = []
-    for (brand_name, cid, cname, obj, status, d_budget, l_budget), cg in df.groupby(
+    for (brand_name, acc_id_g, platform_g, cid, cname, obj, status, d_budget, l_budget), cg in df.groupby(
         [
             "brand",
+            "account_id",
+            "platform",
             "campaign_id",
             "campaign_name",
             "objective",
@@ -448,6 +567,7 @@ def build_full_dashboard_json(
             cg.groupby(["fecha_dt", "fecha"], as_index=False)
             .agg(
                 leads=("leads", "sum"),
+                messaging_conversations=("messaging_conversations", "sum"),
                 spend=("spend", "sum"),
                 impressions=("impressions", "sum"),
                 clicks=("clicks", "sum"),
@@ -455,9 +575,10 @@ def build_full_dashboard_json(
             .set_index("fecha_dt")
             .reindex(full_date_index)
             .fillna(
-                {"leads": 0, "spend": 0.0, "impressions": 0, "clicks": 0}
+                {"leads": 0, "messaging_conversations": 0, "spend": 0.0, "impressions": 0, "clicks": 0}
             )
         )
+        cg_full["messaging_conversations"] = cg_full["messaging_conversations"].astype(int)
         cg_full["fecha"] = cg_full.index.strftime("%Y-%m-%d")
         cg_full["leads"] = cg_full["leads"].astype(int)
         cg_full["spend"] = cg_full["spend"].round(2)
@@ -468,6 +589,8 @@ def build_full_dashboard_json(
             {
                 "fecha": r["fecha"],
                 "leads": int(r["leads"]),
+                "messaging_conversations": int(r["messaging_conversations"]),
+                "other_leads": 0,
                 "spend": float(r["spend"]),
                 "cpl": (
                     round(float(r["spend"]) / int(r["leads"]), 2)
@@ -480,12 +603,15 @@ def build_full_dashboard_json(
             for _, r in cg_full.iterrows()
         ]
 
+        total_wa = int(cg_full["messaging_conversations"].sum())
         total_leads = int(cg_full["leads"].sum())
         total_spend = round(float(cg_full["spend"].sum()), 2)
 
         comparacion_campanas.append(
             {
                 "brand": brand_name,
+                "account_id": acc_id_g,
+                "platform": platform_g,
                 "campaign_id": cid,
                 "campaign_name": cname,
                 "objective": obj,
@@ -495,6 +621,7 @@ def build_full_dashboard_json(
                     None if pd.isna(l_budget) else float(l_budget)
                 ),
                 "total_leads": total_leads,
+                "total_messaging_conversations": total_wa,
                 "total_spend": total_spend,
                 "cpl_promedio": (
                     round(total_spend / total_leads, 2)
@@ -517,6 +644,7 @@ def build_full_dashboard_json(
             "generated_at": date.today().isoformat(),
             "meses_disponibles": filterable_months,
             "scopes": ["Juntos", "Motoria", "Jetour"],
+            "plataformas": sorted(df["platform"].dropna().unique().tolist()),
             "accounts_ok": accounts_ok,
             "accounts_failed": accounts_failed,
         },
