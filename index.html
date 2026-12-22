@@ -453,6 +453,7 @@
     }
 
     function extractPacedBrand(campObj) {
+      if (campObj.marca) return campObj.marca;
       const cname = String(campObj.campaign_name || "");
       const brackets = [...cname.matchAll(/\[([^\]]+)\]/g)].map(m => m[1].trim());
 
@@ -461,16 +462,13 @@
         if (low.includes("karry")) return "Karry";
         if (low.includes("rely")) return "Rely";
         if (low.includes("jetour")) return "Jetour";
-        if (low.includes("motoria")) return "Motoria";
       }
 
       const nameL = cname.toLowerCase();
       if (/\bkarry\b/.test(nameL)) return "Karry";
       if (/\brely\b/.test(nameL)) return "Rely";
       if (/\bjetour\b/.test(nameL)) return "Jetour";
-      if (/\bmotoria\b/.test(nameL)) return "Motoria";
-
-      return resolveAccount(campObj);
+      return "Sin marca";
     }
 
     const WEEK_RANGES = { W1: [1, 7], W2: [8, 14], W3: [15, 21], W4: [22, 28], W5: [29, 31] };
@@ -1065,8 +1063,8 @@
       let waLeads = 0, formLeads = 0, otherLeads = 0;
       let waSpend = 0, formSpend = 0, otherSpend = 0;
 
-      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
-      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0, Motoria: 0 };
+      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0 };
+      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0 };
 
       getEnrichedCampaigns().forEach(c => {
         if (campId !== "ALL" && c.campaign_id !== campId) return;
@@ -1146,13 +1144,10 @@
       const brandPalette = {
         Jetour: "#f97316",
         Karry: "#a855f7",
-        Rely: "#eab308",
-        Motoria: "#38bdf8"
+        Rely: "#eab308"
       };
 
-      const orderedBrands = currentAccount === "Motoria"
-        ? ["Motoria"]
-        : ["Jetour", "Karry", "Rely", "Motoria"];
+      const orderedBrands = ["Jetour", "Karry", "Rely"];
 
       const brandItems = orderedBrands.map(b => ({
         key: b,
@@ -1279,7 +1274,7 @@
     }
 
     function brandBadgeClass(brand) {
-      if (brand === "Motoria") return "b-motoria";
+      if (brand === "Motoria" || brand === "Sin marca") return "b-motoria";
       if (brand === "Karry") return "b-karry";
       if (brand === "Rely") return "b-rely";
       return "b-jetour";
