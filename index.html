@@ -1200,12 +1200,12 @@
       let waLeads = 0, formLeads = 0, otherLeads = 0;
       let waSpend = 0, formSpend = 0, otherSpend = 0;
 
-      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0 };
-      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0 };
+      const brandLeadsMap = { Jetour: 0, Karry: 0, Rely: 0, Otros: 0 };
+      const brandSpendMap = { Jetour: 0, Karry: 0, Rely: 0, Otros: 0 };
 
       getEnrichedCampaigns().forEach(c => {
         if (campId !== "ALL" && c.campaign_id !== campId) return;
-        const b = c.pacedBrand;
+        const b = ["Jetour", "Karry", "Rely"].includes(c.pacedBrand) ? c.pacedBrand : "Otros";
 
         let campMonthLeads = 0;
         let campMonthSpend = 0;
@@ -1281,10 +1281,11 @@
       const brandPalette = {
         Jetour: "#f97316",
         Karry: "#a855f7",
-        Rely: "#eab308"
+        Rely: "#eab308",
+        Otros: "#64748b"
       };
 
-      const orderedBrands = ["Jetour", "Karry", "Rely"];
+      const orderedBrands = ["Jetour", "Karry", "Rely", "Otros"];
 
       const brandItems = orderedBrands.map(b => ({
         key: b,
