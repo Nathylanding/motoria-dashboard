@@ -294,6 +294,34 @@
       </div>
     </div>
 
+    <section class="grid-charts">
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
+            <p class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</p>
+          </div>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-leads-line" type="button">↻ Rotar</button>
+          </div>
+        </div>
+        <div class="chart-wrap"><canvas id="leadsDayOfMonthChart"></canvas></div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <div>
+            <h2>Comparativa Diaria de Gasto ($) — Día del Mes (1 al 31)</h2>
+            <p class="hint" id="spend-chart-hint">Mes seleccionado vs Mes pasado</p>
+          </div>
+          <div class="panel-actions">
+            <button class="rotate-btn" id="rotate-spend-line" type="button">↻ Rotar</button>
+          </div>
+        </div>
+        <div class="chart-wrap"><canvas id="spendDayOfMonthChart"></canvas></div>
+      </div>
+    </section>
+
     <section class="kpis" id="kpi-grid"></section>
 
     <section class="grid-charts">
@@ -350,12 +378,12 @@
       </div>
     </section>
 
-    <section class="grid-charts">
-      <div class="panel">
+    <section class="panel">
+      <div>
         <div class="panel-head">
           <div>
-            <h2>Distribución por Plataforma (Meta vs TikTok)</h2>
-            <p class="hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
+            <h2 id="platform-title">Meta vs TikTok</h2>
+            <p class="hint" id="platform-hint">Haz clic en un sector o en su fila para filtrar el tablero</p>
           </div>
           <div class="panel-actions">
             <button class="rotate-btn" id="rotate-platform-donut" type="button">↻ Rotar</button>
@@ -382,29 +410,54 @@
       <div class="panel">
         <div class="panel-head">
           <div>
-            <h2 id="leads-chart-title">Comparativa Diaria de Leads — Día del Mes (1 al 31)</h2>
-            <p class="hint" id="leads-chart-hint">Mes seleccionado vs Mes pasado</p>
+            <h2 id="metacamp-title">Meta: Gasto por Campaña</h2>
+            <p class="hint" id="metacamp-hint"></p>
           </div>
           <div class="panel-actions">
-            <button class="rotate-btn" id="rotate-leads-line" type="button">↻ Rotar</button>
+            <div class="seg-toggle" id="metacamp-metric-toggle">
+              <button class="seg-btn" data-metric="LEADS">Leads</button>
+              <button class="seg-btn active" data-metric="SPEND">Gasto ($)</button>
+            </div>
           </div>
         </div>
-        <div class="chart-wrap"><canvas id="leadsDayOfMonthChart"></canvas></div>
+        <div class="donut-layout">
+          <div class="donut-canvas-box">
+            <canvas id="metaCampDonutChart"></canvas>
+            <div class="donut-center">
+              <div class="dc-val" id="metacamp-center-val">0</div>
+              <div class="dc-lbl" id="metacamp-center-lbl">Gasto total</div>
+            </div>
+          </div>
+          <div class="breakdown-list" id="metacamp-breakdown-list"></div>
+        </div>
       </div>
 
       <div class="panel">
         <div class="panel-head">
           <div>
-            <h2>Comparativa Diaria de Gasto ($) — Día del Mes (1 al 31)</h2>
-            <p class="hint" id="spend-chart-hint">Mes seleccionado vs Mes pasado</p>
+            <h2 id="ttcamp-title">TikTok: Gasto por Campaña</h2>
+            <p class="hint" id="ttcamp-hint"></p>
           </div>
           <div class="panel-actions">
-            <button class="rotate-btn" id="rotate-spend-line" type="button">↻ Rotar</button>
+            <div class="seg-toggle" id="ttcamp-metric-toggle">
+              <button class="seg-btn" data-metric="LEADS">Leads</button>
+              <button class="seg-btn active" data-metric="SPEND">Gasto ($)</button>
+            </div>
           </div>
         </div>
-        <div class="chart-wrap"><canvas id="spendDayOfMonthChart"></canvas></div>
+        <div class="donut-layout">
+          <div class="donut-canvas-box">
+            <canvas id="ttCampDonutChart"></canvas>
+            <div class="donut-center">
+              <div class="dc-val" id="ttcamp-center-val">0</div>
+              <div class="dc-lbl" id="ttcamp-center-lbl">Gasto total</div>
+            </div>
+          </div>
+          <div class="breakdown-list" id="ttcamp-breakdown-list"></div>
+        </div>
       </div>
     </section>
+
 
     <section class="panel">
       <div class="panel-head">
@@ -454,6 +507,10 @@
     let channelDonutChart = null;
     let brandDonutChart = null;
     let platformDonutChart = null;
+    let metaCampDonutChart = null;
+    let ttCampDonutChart = null;
+    let metaCampMetric = "SPEND";
+    let ttCampMetric = "SPEND";
     let platformMetric = "LEADS";
     let platformRotationDeg = 0;
     let leadsChart = null;
@@ -695,6 +752,17 @@
           btn.classList.add("active");
           platformMetric = btn.dataset.metric;
           renderDonuts();
+        });
+      });
+
+      [["metacamp", v => metaCampMetric = v], ["ttcamp", v => ttCampMetric = v]].forEach(([id, setter]) => {
+        document.querySelectorAll(`#${id}-metric-toggle .seg-btn`).forEach(btn => {
+          btn.addEventListener("click", () => {
+            document.querySelectorAll(`#${id}-metric-toggle .seg-btn`).forEach(b => b.classList.remove("active"));
+            btn.classList.add("active");
+            setter(btn.dataset.metric);
+            renderDonuts();
+          });
         });
       });
 
@@ -1240,10 +1308,14 @@
       // ---- Plataforma: Meta vs TikTok (no depende del filtro de plataforma) ----
       const platLeads = { Meta: 0, TikTok: 0 };
       const platSpend = { Meta: 0, TikTok: 0 };
+      const campAgg = { Meta: {}, TikTok: {} };
       getEnrichedCampaigns(true).forEach(c => {
-        if (campId !== "ALL" && c.campaign_id !== campId) return;
         if (!matchesAccountAndBrand(c, brandFilter)) return;
+        const countPlat = campId === "ALL" || c.campaign_id === campId;
         const pl = c.platform === "TikTok" ? "TikTok" : "Meta";
+        const ck = c.campaign_name || c.campaign_id;
+        const agg = campAgg[pl][ck] || (campAgg[pl][ck] = { name: ck, id: c.campaign_id, leads: 0, spend: 0 });
+        const l0 = platLeads[pl], s0 = platSpend[pl];
         (c.historial_diario || []).forEach(h => {
           const ym = h.fecha.slice(0, 7);
           const d = Number(h.fecha.slice(8, 10));
@@ -1261,8 +1333,59 @@
             platSpend[pl] += sp;
           }
         });
+        agg.leads += platLeads[pl] - l0;
+        agg.spend += platSpend[pl] - s0;
+        if (!countPlat) { platLeads[pl] = l0; platSpend[pl] = s0; }
       });
       const platSel = document.getElementById("platform-filter").value;
+      const scopeName = brandFilter !== "ALL" ? brandFilter : currentAccount;
+      const cplOf = (pl) => platLeads[pl] > 0 ? fmtMoney(platSpend[pl] / platLeads[pl]) : "—";
+      document.getElementById("platform-title").textContent =
+        `Meta vs TikTok (${platformMetric === "SPEND" ? "Gasto" : "Leads"}): ${scopeName}`;
+      document.getElementById("platform-hint").textContent =
+        `CPL Meta ${cplOf("Meta")} · CPL TikTok ${cplOf("TikTok")} · clic para filtrar por plataforma`;
+
+      const CAMP_COLORS = ["#f97316", "#38bdf8", "#22c55e", "#f59e0b", "#ec4899", "#a855f7", "#14b8a6", "#ef4444"];
+      const renderCampPie = (pl, prefix, metric, existing, canvasId) => {
+        const list = Object.values(campAgg[pl]).filter(x => x.spend > 0 || x.leads > 0);
+        list.sort((a, b) => (metric === "SPEND" ? b.spend - a.spend : b.leads - a.leads));
+        let items = list.slice(0, 7).map((x, i) => ({
+          key: x.id, label: x.name, color: CAMP_COLORS[i],
+          value: metric === "SPEND" ? Number(x.spend.toFixed(2)) : x.leads
+        }));
+        if (list.length > 7) {
+          const rest = list.slice(7);
+          items.push({
+            key: "__OTROS__", label: `Otras (${rest.length})`, color: "#64748b",
+            value: metric === "SPEND" ? Number(rest.reduce((a, x) => a + x.spend, 0).toFixed(2)) : rest.reduce((a, x) => a + x.leads, 0)
+          });
+        }
+        const tl = list.reduce((a, x) => a + x.leads, 0), ts = list.reduce((a, x) => a + x.spend, 0);
+        document.getElementById(`${prefix}-title`).textContent =
+          `${pl}: ${metric === "SPEND" ? "Gasto" : "Leads"} por Campaña (${scopeName})`;
+        document.getElementById(`${prefix}-hint`).textContent = items.length
+          ? `Total ${pl}: ${fmtMoney(ts)} · ${fmtInt(tl)} leads · CPL ${tl > 0 ? fmtMoney(ts / tl) : "—"}`
+          : `Sin datos de ${pl} en este periodo`;
+        return buildDonutWidget({
+          existingChart: existing,
+          canvasId,
+          centerValId: `${prefix}-center-val`,
+          centerLblId: `${prefix}-center-lbl`,
+          listId: `${prefix}-breakdown-list`,
+          items,
+          metric,
+          selectedKey: campId !== "ALL" ? campId : null,
+          onSelectKey: (key) => {
+            if (key === "__OTROS__") return;
+            const sel = document.getElementById("campaign-filter");
+            const target = sel.value === key ? "ALL" : key;
+            if ([...sel.options].some(o => o.value === target)) { sel.value = target; renderAll(); }
+          }
+        });
+      };
+      metaCampDonutChart = renderCampPie("Meta", "metacamp", metaCampMetric, metaCampDonutChart, "metaCampDonutChart");
+      ttCampDonutChart = renderCampPie("TikTok", "ttcamp", ttCampMetric, ttCampDonutChart, "ttCampDonutChart");
+
       const platformItems = [
         { key: "Meta", label: "Meta", color: "#3b82f6" },
         { key: "TikTok", label: "TikTok", color: "#ec4899" }
