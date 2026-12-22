@@ -260,6 +260,75 @@ def get_daily_insights(
     return rows
 
 
+def get_campaign_totals(
+    account_id: str, access_token: str, since: str, until: str, increment: Any
+) -> Dict[tuple, Dict[str, int]]:
+    """Totales a nivel campaña (como los muestra Meta). increment=1 -> por día; "monthly" -> por mes."""
+    act_id = account_id if account_id.startswith("act_") else f"act_{account_id}"
+    url = f"https://graph.facebook.com/{API_VERSION}/{act_id}/insights"
+    params: Optional[Dict[str, Any]] = {
+        "access_token": access_token,
+        "level": "campaign",
+        "fields": "campaign_id,date_start,actions",
+        "time_range": json.dumps({"since": since, "until": until}),
+        "time_increment": increment,
+        "limit": 500,
+    }
+    out: Dict[tuple, Dict[str, int]] = {}
+    while url:
+        payload = _graph_get(url, params=params)
+        for r in payload.get("data", []):
+            key_date = r.get("date_start") or ""
+            if increment == "monthly":
+                key_date = key_date[:7]
+            acts = r.get("actions", []) or []
+            out[(r.get("campaign_id"), key_date)] = {
+                "leads": extract_unbiased_leads(acts),
+                "messaging_conversations": extract_messages(acts),
+            }
+        url = payload.get("paging", {}).get("next")
+        params = None
+        time.sleep(0.2)
+    return out
+
+
+def _trim_excess(rows: List[Dict[str, Any]], target: int, metric: str, order_key) -> None:
+    """Si la suma de las filas supera el total oficial de Meta, quita el exceso (nunca suma)."""
+    excess = sum(int(r.get(metric) or 0) for r in rows) - int(target)
+    if excess <= 0:
+        return
+    for r in sorted(rows, key=order_key):
+        if excess <= 0:
+            break
+        take = min(int(r.get(metric) or 0), excess)
+        r[metric] = int(r.get(metric) or 0) - take
+        excess -= take
+
+
+def reconcile_with_campaign_totals(
+    rows: List[Dict[str, Any]], day_tot: Dict[tuple, Dict[str, int]], mon_tot: Dict[tuple, Dict[str, int]]
+) -> None:
+    """Ajusta las filas por conjunto para que cuadren con los totales por campaña de Meta:
+    1) cada día de cada campaña, 2) cada mes de cada campaña (Meta no cuenta dos veces a la misma persona)."""
+    from collections import defaultdict
+    for metric in ("leads", "messaging_conversations"):
+        by_day: Dict[tuple, List[Dict[str, Any]]] = defaultdict(list)
+        for r in rows:
+            by_day[(r["campaign_id"], r["fecha"])].append(r)
+        for key, grp in by_day.items():
+            if key in day_tot:
+                _trim_excess(grp, day_tot[key][metric], metric, lambda r: -int(r.get(metric) or 0))
+        by_mon: Dict[tuple, List[Dict[str, Any]]] = defaultdict(list)
+        for r in rows:
+            by_mon[(r["campaign_id"], str(r["fecha"])[:7])].append(r)
+        for key, grp in by_mon.items():
+            if key in mon_tot:
+                _trim_excess(grp, mon_tot[key][metric], metric,
+                             lambda r: (-int(str(r["fecha"]).replace("-", "")), -int(r.get(metric) or 0)))
+    for r in rows:
+        r["cpl"] = round(r["spend"] / r["leads"], 2) if r.get("leads") else None
+
+
 def extract_unbiased_leads(actions_list: List[Dict[str, Any]]) -> int:
     if not actions_list:
         return 0
@@ -417,6 +486,7 @@ def build_full_dashboard_json(
 
             insights = get_daily_insights(acc_id, token, since, until)
             accounts_ok.append({"brand": brand, "account_id": acc_id})
+            start_idx = len(raw_rows)
 
             for r in insights:
                 cid = r.get("campaign_id")
@@ -458,6 +528,17 @@ def build_full_dashboard_json(
                         ),
                     }
                 )
+            # Cuadrar con los totales oficiales de Meta por campaña (día y mes)
+            try:
+                day_tot = get_campaign_totals(acc_id, token, since, until, 1)
+                mon_tot = get_campaign_totals(acc_id, token, since, until, "monthly")
+                acc_rows = raw_rows[start_idx:]
+                antes = sum(r["leads"] + r["messaging_conversations"] for r in acc_rows)
+                reconcile_with_campaign_totals(acc_rows, day_tot, mon_tot)
+                despues = sum(r["leads"] + r["messaging_conversations"] for r in acc_rows)
+                print(f"  Ajuste con totales de Meta ({brand}): {antes} -> {despues} resultados")
+            except Exception as rec_exc:
+                print(f"  Aviso: no se pudo cuadrar con totales de campaña ({brand}): {rec_exc}")
         except Exception as acc_exc:
             print(f"ERROR en cuenta {brand} ({acc_id}): {acc_exc}")
             accounts_failed.append(
