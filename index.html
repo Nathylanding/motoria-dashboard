@@ -244,18 +244,43 @@
         </div>
 
         <div class="filter-box">
-          <label for="origin-filter">Canal / Origen</label>
+          <label for="platform-filter">Plataforma</label>
+          <select id="platform-filter">
+            <option value="ALL">Meta + TikTok</option>
+            <option value="Meta">Meta</option>
+            <option value="TikTok">TikTok</option>
+          </select>
+        </div>
+
+        <div class="filter-box">
+          <label for="origin-filter">Canal</label>
           <select id="origin-filter">
-            <option value="ALL">Todos (WhatsApp + Formulario + Otros)</option>
+            <option value="ALL">Todos (WhatsApp + Formulario)</option>
             <option value="WHATSAPP">WhatsApp</option>
             <option value="FORM">Formulario</option>
-            <option value="OTHER">Otros</option>
           </select>
         </div>
 
         <div class="filter-box">
           <label for="month-filter">Mes</label>
           <select id="month-filter"></select>
+        </div>
+
+        <div class="filter-box">
+          <label for="week-filter">Semana</label>
+          <select id="week-filter">
+            <option value="ALL">Todas las semanas</option>
+            <option value="W1">Semana 1 (Días 1–7)</option>
+            <option value="W2">Semana 2 (Días 8–14)</option>
+            <option value="W3">Semana 3 (Días 15–21)</option>
+            <option value="W4">Semana 4 (Días 22–28)</option>
+            <option value="W5">Semana 5 (Días 29–31)</option>
+          </select>
+        </div>
+
+        <div class="filter-box">
+          <label for="day-filter">Día</label>
+          <select id="day-filter"><option value="ALL">Todos los días</option></select>
         </div>
 
         <div class="filter-box">
@@ -364,6 +389,9 @@
         <table>
           <thead>
             <tr>
+              <th>Lugar</th>
+              <th>Plataforma</th>
+              <th>Canal</th>
               <th>Marca</th>
               <th>Campaña</th>
               <th>Estado</th>
@@ -445,12 +473,50 @@
       return resolveAccount(campObj);
     }
 
+    const WEEK_RANGES = { W1: [1, 7], W2: [8, 14], W3: [15, 21], W4: [22, 28], W5: [29, 31] };
+
+    function detectCanal(c) {
+      const name = String(c.campaign_name || "").toUpperCase();
+      if (Number(c.total_messaging_conversations || 0) > 0) return "WhatsApp";
+      if (/WHATSAPP|\bWA\]|-WA\]|\[SMS\]|MENSAJ/.test(name)) return "WhatsApp";
+      return "Formulario";
+    }
+
+    function dayPasses(fecha) {
+      const d = Number(String(fecha).slice(8, 10));
+      const daySel = document.getElementById("day-filter")?.value || "ALL";
+      const weekSel = document.getElementById("week-filter")?.value || "ALL";
+      if (daySel !== "ALL" && d !== Number(daySel)) return false;
+      if (weekSel !== "ALL") {
+        const [a, b] = WEEK_RANGES[weekSel];
+        if (d < a || d > b) return false;
+      }
+      return true;
+    }
+
     function getEnrichedCampaigns() {
-      return (RAW.comparacion_campanas_diaria || []).map(c => ({
-        ...c,
-        accountGroup: resolveAccount(c),
-        pacedBrand: extractPacedBrand(c)
-      }));
+      const platSel = document.getElementById("platform-filter")?.value || "ALL";
+      const filterDays = (document.getElementById("day-filter")?.value || "ALL") !== "ALL"
+        || (document.getElementById("week-filter")?.value || "ALL") !== "ALL";
+      return (RAW.comparacion_campanas_diaria || [])
+        .map(c => ({
+          ...c,
+          platform: c.platform || "Meta",
+          canal: detectCanal(c),
+          accountGroup: resolveAccount(c),
+          pacedBrand: extractPacedBrand(c),
+          historial_diario: filterDays
+            ? (c.historial_diario || []).filter(h => dayPasses(h.fecha))
+            : (c.historial_diario || [])
+        }))
+        .filter(c => platSel === "ALL" || c.platform === platSel);
+    }
+
+    function populateDayFilter() {
+      const sel = document.getElementById("day-filter");
+      if (!sel) return;
+      sel.innerHTML = '<option value="ALL">Todos los días</option>' +
+        Array.from({ length: 31 }, (_, i) => `<option value="${i + 1}">Día ${i + 1}</option>`).join("");
     }
 
     function labelMonth(ym) {
@@ -604,6 +670,19 @@
       });
 
       document.getElementById("granularity-filter").addEventListener("change", renderAll);
+      populateDayFilter();
+      ["platform-filter", "week-filter", "day-filter"].forEach(id => {
+        document.getElementById(id).addEventListener("change", () => {
+          if (id === "week-filter" && document.getElementById("week-filter").value !== "ALL") {
+            document.getElementById("day-filter").value = "ALL";
+          }
+          if (id === "day-filter" && document.getElementById("day-filter").value !== "ALL") {
+            document.getElementById("week-filter").value = "ALL";
+          }
+          populateCampaignFilter();
+          renderAll();
+        });
+      });
       document.getElementById("origin-filter").addEventListener("change", renderAll);
       document.getElementById("month-filter").addEventListener("change", renderAll);
       document.getElementById("campaign-filter").addEventListener("change", renderAll);
@@ -1219,7 +1298,8 @@
       const brandTxt = brandFilter === "ALL" ? "Todas" : brandFilter;
 
       document.getElementById("table-subtitle").textContent =
-        `Cuenta: ${currentAccount} · ${originLabel(origin)} · Marca: ${brandTxt} · Días 1–${cutoffDay} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
+        `Cuenta: ${currentAccount} · Plataforma: ${(document.getElementById("platform-filter").value === "ALL") ? "Meta + TikTok" : document.getElementById("platform-filter").value} · ${originLabel(origin)} · Marca: ${brandTxt} · ` +
+        `${(document.getElementById("day-filter").value !== "ALL") ? "Día " + document.getElementById("day-filter").value : (document.getElementById("week-filter").value !== "ALL" ? document.getElementById("week-filter").selectedOptions[0].text : "Días 1–" + cutoffDay)} de ${labelMonth(selectedYM)} vs ${labelMonth(prevYM)}`;
 
       const rows = getEnrichedCampaigns().filter(c => {
         if (!matchesAccountAndBrand(c, brandFilter)) return false;
@@ -1262,6 +1342,9 @@
 
         return `
           <tr>
+            <td>${c.accountGroup}</td>
+            <td>${c.platform}</td>
+            <td>${c.canal}</td>
             <td><span class="badge ${badgeCls}">${c.pacedBrand}</span></td>
             <td class="camp-name" title="${c.campaign_name}">${c.campaign_name}</td>
             <td>${c.effective_status || "-"}</td>
