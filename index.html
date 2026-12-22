@@ -294,6 +294,8 @@
       </div>
     </div>
 
+    <section class="kpis" id="kpi-grid"></section>
+
     <section class="grid-charts">
       <div class="panel">
         <div class="panel-head">
@@ -322,7 +324,6 @@
       </div>
     </section>
 
-    <section class="kpis" id="kpi-grid"></section>
 
     <section class="grid-charts">
       <div class="panel">
@@ -599,16 +600,24 @@
       const filterDays = (document.getElementById("day-filter")?.value || "ALL") !== "ALL"
         || (document.getElementById("week-filter")?.value || "ALL") !== "ALL";
       return (RAW.comparacion_campanas_diaria || [])
-        .map(c => ({
-          ...c,
-          platform: c.platform || "Meta",
-          canal: detectCanal(c),
-          accountGroup: resolveAccount(c),
-          pacedBrand: extractPacedBrand(c),
-          historial_diario: filterDays
-            ? (c.historial_diario || []).filter(h => dayPasses(h.fecha))
-            : (c.historial_diario || [])
-        }))
+        .map(c => {
+          const canal = detectCanal(c);
+          // Igual que la columna "Resultados" de Meta: cada campaña cuenta solo su propio resultado
+          // (Formulario = leads del formulario; WhatsApp = conversaciones iniciadas)
+          const hist = (c.historial_diario || [])
+            .filter(h => !filterDays || dayPasses(h.fecha))
+            .map(h => canal === "Formulario"
+              ? { ...h, messaging_conversations: 0 }
+              : { ...h, leads: 0 });
+          return {
+            ...c,
+            platform: c.platform || "Meta",
+            canal,
+            accountGroup: resolveAccount(c),
+            pacedBrand: extractPacedBrand(c),
+            historial_diario: hist
+          };
+        })
         .filter(c => ignorePlatform || platSel === "ALL" || c.platform === platSel);
     }
 
