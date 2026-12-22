@@ -492,6 +492,17 @@
       return true;
     }
 
+    function periodLabel(cutoffDay) {
+      const daySel = document.getElementById("day-filter")?.value || "ALL";
+      const weekSel = document.getElementById("week-filter")?.value || "ALL";
+      if (daySel !== "ALL") return `día ${daySel}`;
+      if (weekSel !== "ALL") {
+        const [a, b] = WEEK_RANGES[weekSel];
+        return `${a}–${Math.min(b, cutoffDay)}`;
+      }
+      return `1–${cutoffDay}`;
+    }
+
     function getEnrichedCampaigns() {
       const platSel = document.getElementById("platform-filter")?.value || "ALL";
       const filterDays = (document.getElementById("day-filter")?.value || "ALL") !== "ALL"
@@ -928,7 +939,7 @@
 
       const mixSub = aligned.origin === "ALL"
         ? `WA: <strong>${fmtInt(aligned.mtdWaCur)}</strong> · Form: <strong>${fmtInt(aligned.mtdFormCur)}</strong> · Otros: <strong>${fmtInt(aligned.mtdOtherCur)}</strong>`
-        : `${labelMonth(aligned.prevYM)} (1–${aligned.cutoffDay}): ${fmtInt(aligned.mtdPrev)}`;
+        : `${labelMonth(aligned.prevYM)} (${periodLabel(aligned.cutoffDay)}): ${fmtInt(aligned.mtdPrev)}`;
 
       const cards = [
         {
@@ -941,7 +952,7 @@
           label: `Gasto al Día (${aligned.activeScopeLabel})`,
           value: fmtMoney(aligned.mtdSpendCur),
           pill: vGasto,
-          sub: `${labelMonth(aligned.prevYM)} (1–${aligned.cutoffDay}): ${fmtMoney(aligned.mtdSpendPrev)}`
+          sub: `${labelMonth(aligned.prevYM)} (${periodLabel(aligned.cutoffDay)}): ${fmtMoney(aligned.mtdSpendPrev)}`
         },
         {
           label: `Costo por ${oLbl} al Día`,
@@ -1303,6 +1314,10 @@
         return true;
       });
 
+      const curSpendOf = (c) => (c.historial_diario || []).reduce((a, h) =>
+        a + ((h.fecha.slice(0, 7) === selectedYM && Number(h.fecha.slice(8, 10)) <= cutoffDay) ? Number(h.spend || 0) : 0), 0);
+      rows.sort((a, b) => curSpendOf(b) - curSpendOf(a));
+
       tbody.innerHTML = rows.map(c => {
         const badgeCls = brandBadgeClass(c.pacedBrand);
         let curWa = 0, curForm = 0, curOther = 0, curFiltered = 0, prevFiltered = 0;
@@ -1328,6 +1343,7 @@
           }
         });
 
+        if (curSpend === 0 && curFiltered === 0) return "";
         const vGasto = formatVarBadge(calcVar(curSpend, prevSpend), true, "neutral");
         const vCount = formatVarBadge(calcVar(curFiltered, prevFiltered), false, "positive");
         const cpl = curFiltered > 0 ? curSpend / curFiltered : null;
@@ -1354,7 +1370,7 @@
             <td class="num">${fmtMoney(cpl)}</td>
           </tr>
         `;
-      }).join("");
+      }).join("") || `<tr><td colspan="15" style="text-align:center;opacity:.7">Sin campañas con gasto o leads en este periodo.</td></tr>`;
     }
 
     function renderAll() {
