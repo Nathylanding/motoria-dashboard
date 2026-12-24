@@ -250,17 +250,17 @@
         "mes": "2026-12",
         "mes_anterior": "2026-11",
         "dias_comparados": 24,
-        "gasto_actual": 6875.51,
+        "gasto_actual": 6897.68,
         "gasto_mes_pasado": 7319.49,
         "var_gasto": {
-          "abs": -443.98,
-          "pct": -6.1
+          "abs": -421.81,
+          "pct": -5.8
         },
-        "leads_actual": 1052,
+        "leads_actual": 1054,
         "leads_mes_pasado": 1613,
         "var_leads": {
-          "abs": -561,
-          "pct": -34.8
+          "abs": -559,
+          "pct": -34.7
         },
         "cpl_actual": 6.54,
         "cpl_mes_pasado": 4.54,
@@ -273,34 +273,34 @@
         "mes": "2026-12",
         "mes_anterior": "2026-11",
         "dias_comparados": 24,
-        "gasto_actual": 5306.43,
+        "gasto_actual": 5318.7,
         "gasto_mes_pasado": 4674.46,
         "var_gasto": {
-          "abs": 631.97,
-          "pct": 13.5
+          "abs": 644.24,
+          "pct": 13.8
         },
-        "leads_actual": 789,
+        "leads_actual": 791,
         "leads_mes_pasado": 1037,
         "var_leads": {
-          "abs": -248,
-          "pct": -23.9
+          "abs": -246,
+          "pct": -23.7
         },
-        "cpl_actual": 6.73,
+        "cpl_actual": 6.72,
         "cpl_mes_pasado": 4.51,
         "var_cpl": {
-          "abs": 2.22,
-          "pct": 49.2
+          "abs": 2.21,
+          "pct": 49.0
         }
       },
       "Jetour": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
         "dias_comparados": 24,
-        "gasto_actual": 1569.08,
+        "gasto_actual": 1578.98,
         "gasto_mes_pasado": 2645.03,
         "var_gasto": {
-          "abs": -1075.95,
-          "pct": -40.7
+          "abs": -1066.05,
+          "pct": -40.3
         },
         "leads_actual": 263,
         "leads_mes_pasado": 576,
@@ -308,11 +308,11 @@
           "abs": -313,
           "pct": -54.3
         },
-        "cpl_actual": 5.97,
+        "cpl_actual": 6.0,
         "cpl_mes_pasado": 4.59,
         "var_cpl": {
-          "abs": 1.38,
-          "pct": 30.1
+          "abs": 1.41,
+          "pct": 30.7
         }
       }
     }
@@ -3469,10 +3469,10 @@
       "scope": "Juntos",
       "leads": 51,
       "messaging_conversations": 25,
-      "spend": 340.99,
+      "spend": 341.0,
       "cpl_diario": 6.69,
       "promedio_movil_7d": 35.86,
-      "impressions": 106361,
+      "impressions": 106364,
       "clicks": 1645,
       "fecha_mes_pasado": "2026-11-22",
       "leads_mes_pasado": 72,
@@ -3482,7 +3482,7 @@
       },
       "spend_mes_pasado": 363.05,
       "var_spend_vs_mes_pasado": {
-        "abs": -22.06,
+        "abs": -22.05,
         "pct": -6.1
       }
     },
@@ -3491,11 +3491,11 @@
       "scope": "Juntos",
       "leads": 58,
       "messaging_conversations": 17,
-      "spend": 425.93,
+      "spend": 425.97,
       "cpl_diario": 7.34,
       "promedio_movil_7d": 40.43,
-      "impressions": 130042,
-      "clicks": 2001,
+      "impressions": 130084,
+      "clicks": 2002,
       "fecha_mes_pasado": "2026-11-23",
       "leads_mes_pasado": 49,
       "var_leads_vs_mes_pasado": {
@@ -3504,30 +3504,30 @@
       },
       "spend_mes_pasado": 268.97,
       "var_spend_vs_mes_pasado": {
-        "abs": 156.96,
+        "abs": 157.0,
         "pct": 58.4
       }
     },
     {
       "fecha": "2026-12-24",
       "scope": "Juntos",
-      "leads": 21,
-      "messaging_conversations": 10,
-      "spend": 163.65,
-      "cpl_diario": 7.79,
-      "promedio_movil_7d": 38.71,
-      "impressions": 40888,
-      "clicks": 683,
+      "leads": 23,
+      "messaging_conversations": 13,
+      "spend": 185.77,
+      "cpl_diario": 8.08,
+      "promedio_movil_7d": 39.0,
+      "impressions": 46974,
+      "clicks": 802,
       "fecha_mes_pasado": "2026-11-24",
       "leads_mes_pasado": 50,
       "var_leads_vs_mes_pasado": {
-        "abs": -29,
-        "pct": -58.0
+        "abs": -27,
+        "pct": -54.0
       },
       "spend_mes_pasado": 248.95,
       "var_spend_vs_mes_pasado": {
-        "abs": -85.3,
-        "pct": -34.3
+        "abs": -63.18,
+        "pct": -25.4
       }
     },
     {
@@ -6684,7 +6684,7 @@
       "spend": 260.97,
       "cpl_diario": 6.21,
       "promedio_movil_7d": 34.57,
-      "impressions": 84850,
+      "impressions": 84852,
       "clicks": 1263,
       "fecha_mes_pasado": "2026-11-22",
       "leads_mes_pasado": 41,
@@ -6703,10 +6703,10 @@
       "scope": "Motoria",
       "leads": 28,
       "messaging_conversations": 16,
-      "spend": 232.55,
+      "spend": 232.56,
       "cpl_diario": 8.31,
       "promedio_movil_7d": 34.86,
-      "impressions": 75951,
+      "impressions": 75972,
       "clicks": 1094,
       "fecha_mes_pasado": "2026-11-23",
       "leads_mes_pasado": 34,
@@ -6716,30 +6716,30 @@
       },
       "spend_mes_pasado": 166.84,
       "var_spend_vs_mes_pasado": {
-        "abs": 65.71,
+        "abs": 65.72,
         "pct": 39.4
       }
     },
     {
       "fecha": "2026-12-24",
       "scope": "Motoria",
-      "leads": 12,
-      "messaging_conversations": 10,
-      "spend": 80.47,
-      "cpl_diario": 6.71,
-      "promedio_movil_7d": 31.86,
-      "impressions": 18516,
-      "clicks": 365,
+      "leads": 14,
+      "messaging_conversations": 12,
+      "spend": 92.73,
+      "cpl_diario": 6.62,
+      "promedio_movil_7d": 32.14,
+      "impressions": 21700,
+      "clicks": 432,
       "fecha_mes_pasado": "2026-11-24",
       "leads_mes_pasado": 32,
       "var_leads_vs_mes_pasado": {
-        "abs": -20,
-        "pct": -62.5
+        "abs": -18,
+        "pct": -56.2
       },
       "spend_mes_pasado": 168.74,
       "var_spend_vs_mes_pasado": {
-        "abs": -88.27,
-        "pct": -52.3
+        "abs": -76.01,
+        "pct": -45.0
       }
     },
     {
@@ -9893,10 +9893,10 @@
       "scope": "Jetour",
       "leads": 9,
       "messaging_conversations": 0,
-      "spend": 80.02,
+      "spend": 80.03,
       "cpl_diario": 8.89,
       "promedio_movil_7d": 1.29,
-      "impressions": 21511,
+      "impressions": 21512,
       "clicks": 382,
       "fecha_mes_pasado": "2026-11-22",
       "leads_mes_pasado": 31,
@@ -9906,7 +9906,7 @@
       },
       "spend_mes_pasado": 155.9,
       "var_spend_vs_mes_pasado": {
-        "abs": -75.88,
+        "abs": -75.87,
         "pct": -48.7
       }
     },
@@ -9915,11 +9915,11 @@
       "scope": "Jetour",
       "leads": 30,
       "messaging_conversations": 1,
-      "spend": 193.38,
+      "spend": 193.41,
       "cpl_diario": 6.45,
       "promedio_movil_7d": 5.57,
-      "impressions": 54091,
-      "clicks": 907,
+      "impressions": 54112,
+      "clicks": 908,
       "fecha_mes_pasado": "2026-11-23",
       "leads_mes_pasado": 15,
       "var_leads_vs_mes_pasado": {
@@ -9928,20 +9928,20 @@
       },
       "spend_mes_pasado": 102.13,
       "var_spend_vs_mes_pasado": {
-        "abs": 91.25,
-        "pct": 89.3
+        "abs": 91.28,
+        "pct": 89.4
       }
     },
     {
       "fecha": "2026-12-24",
       "scope": "Jetour",
       "leads": 9,
-      "messaging_conversations": 0,
-      "spend": 83.18,
-      "cpl_diario": 9.24,
+      "messaging_conversations": 1,
+      "spend": 93.04,
+      "cpl_diario": 10.34,
       "promedio_movil_7d": 6.86,
-      "impressions": 22372,
-      "clicks": 318,
+      "impressions": 25274,
+      "clicks": 370,
       "fecha_mes_pasado": "2026-11-24",
       "leads_mes_pasado": 18,
       "var_leads_vs_mes_pasado": {
@@ -9950,8 +9950,8 @@
       },
       "spend_mes_pasado": 80.21,
       "var_spend_vs_mes_pasado": {
-        "abs": 2.97,
-        "pct": 3.7
+        "abs": 12.83,
+        "pct": 16.0
       }
     }
   ],
@@ -9968,8 +9968,8 @@
       "daily_budget": null,
       "lifetime_budget": null,
       "total_leads": 4082,
-      "total_messaging_conversations": 32,
-      "total_spend": 16116.24,
+      "total_messaging_conversations": 33,
+      "total_spend": 16126.14,
       "cpl_promedio": 3.95,
       "historial_diario": [
         {
@@ -11407,9 +11407,9 @@
           "leads": 9,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 80.02,
+          "spend": 80.03,
           "cpl": 8.89,
-          "impressions": 21511,
+          "impressions": 21512,
           "clicks": 382
         },
         {
@@ -11417,20 +11417,20 @@
           "leads": 30,
           "messaging_conversations": 1,
           "other_leads": 0,
-          "spend": 193.38,
+          "spend": 193.41,
           "cpl": 6.45,
-          "impressions": 54091,
-          "clicks": 907
+          "impressions": 54112,
+          "clicks": 908
         },
         {
           "fecha": "2026-12-24",
           "leads": 9,
-          "messaging_conversations": 0,
+          "messaging_conversations": 1,
           "other_leads": 0,
-          "spend": 83.18,
-          "cpl": 9.24,
-          "impressions": 22372,
-          "clicks": 318
+          "spend": 93.04,
+          "cpl": 10.34,
+          "impressions": 25274,
+          "clicks": 370
         }
       ]
     },
@@ -27703,10 +27703,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 153,
+      "total_leads": 154,
       "total_messaging_conversations": 4,
-      "total_spend": 1244.8,
-      "cpl_promedio": 8.14,
+      "total_spend": 1249.88,
+      "cpl_promedio": 8.12,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -29145,7 +29145,7 @@
           "other_leads": 0,
           "spend": 90.23,
           "cpl": 7.52,
-          "impressions": 20785,
+          "impressions": 20786,
           "clicks": 427
         },
         {
@@ -29153,20 +29153,20 @@
           "leads": 9,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 80.47,
+          "spend": 80.48,
           "cpl": 8.94,
-          "impressions": 16074,
+          "impressions": 16083,
           "clicks": 355
         },
         {
           "fecha": "2026-12-24",
-          "leads": 4,
+          "leads": 5,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 31.86,
-          "cpl": 7.96,
-          "impressions": 6714,
-          "clicks": 124
+          "spend": 36.93,
+          "cpl": 7.39,
+          "impressions": 7965,
+          "clicks": 150
         }
       ]
     },
@@ -38051,8 +38051,8 @@
       "lifetime_budget": null,
       "total_leads": 97,
       "total_messaging_conversations": 0,
-      "total_spend": 276.88,
-      "cpl_promedio": 2.85,
+      "total_spend": 277.55,
+      "cpl_promedio": 2.86,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -39501,7 +39501,7 @@
           "other_leads": 0,
           "spend": 16.15,
           "cpl": 4.04,
-          "impressions": 4953,
+          "impressions": 4956,
           "clicks": 114
         },
         {
@@ -39509,10 +39509,10 @@
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 4.33,
+          "spend": 5.0,
           "cpl": null,
-          "impressions": 1293,
-          "clicks": 26
+          "impressions": 1492,
+          "clicks": 31
         }
       ]
     },
@@ -41007,8 +41007,8 @@
       "lifetime_budget": null,
       "total_leads": 76,
       "total_messaging_conversations": 0,
-      "total_spend": 621.06,
-      "cpl_promedio": 8.17,
+      "total_spend": 622.71,
+      "cpl_promedio": 8.19,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -42447,7 +42447,7 @@
           "other_leads": 0,
           "spend": 42.37,
           "cpl": 6.05,
-          "impressions": 11070,
+          "impressions": 11071,
           "clicks": 187
         },
         {
@@ -42457,7 +42457,7 @@
           "other_leads": 0,
           "spend": 39.37,
           "cpl": 39.37,
-          "impressions": 9327,
+          "impressions": 9329,
           "clicks": 168
         },
         {
@@ -42465,10 +42465,10 @@
           "leads": 6,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 14.35,
-          "cpl": 2.39,
-          "impressions": 3618,
-          "clicks": 64
+          "spend": 16.0,
+          "cpl": 2.67,
+          "impressions": 4159,
+          "clicks": 70
         }
       ]
     },
@@ -43963,8 +43963,8 @@
       "lifetime_budget": null,
       "total_leads": 67,
       "total_messaging_conversations": 1,
-      "total_spend": 104.11,
-      "cpl_promedio": 1.55,
+      "total_spend": 104.93,
+      "cpl_promedio": 1.57,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -45413,7 +45413,7 @@
           "other_leads": 0,
           "spend": 6.63,
           "cpl": 1.33,
-          "impressions": 2400,
+          "impressions": 2403,
           "clicks": 55
         },
         {
@@ -45421,10 +45421,10 @@
           "leads": 2,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 1.86,
-          "cpl": 0.93,
-          "impressions": 524,
-          "clicks": 15
+          "spend": 2.68,
+          "cpl": 1.34,
+          "impressions": 809,
+          "clicks": 23
         }
       ]
     },
@@ -48395,10 +48395,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 27,
+      "total_leads": 28,
       "total_messaging_conversations": 1,
-      "total_spend": 140.23,
-      "cpl_promedio": 5.19,
+      "total_spend": 140.92,
+      "cpl_promedio": 5.03,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -49852,13 +49852,13 @@
         },
         {
           "fecha": "2026-12-24",
-          "leads": 0,
+          "leads": 1,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 3.79,
-          "cpl": null,
-          "impressions": 569,
-          "clicks": 12
+          "spend": 4.48,
+          "cpl": 4.48,
+          "impressions": 665,
+          "clicks": 20
         }
       ]
     },
@@ -54309,8 +54309,8 @@
       "lifetime_budget": null,
       "total_leads": 13,
       "total_messaging_conversations": 0,
-      "total_spend": 70.18,
-      "cpl_promedio": 5.4,
+      "total_spend": 70.46,
+      "cpl_promedio": 5.42,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -55767,9 +55767,9 @@
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 2.09,
+          "spend": 2.37,
           "cpl": null,
-          "impressions": 329,
+          "impressions": 386,
           "clicks": 5
         }
       ]
@@ -58742,9 +58742,9 @@
       "daily_budget": null,
       "lifetime_budget": 1200.0,
       "total_leads": 1,
-      "total_messaging_conversations": 298,
-      "total_spend": 797.12,
-      "cpl_promedio": 797.12,
+      "total_messaging_conversations": 300,
+      "total_spend": 800.2,
+      "cpl_promedio": 800.2,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -60193,18 +60193,18 @@
           "other_leads": 0,
           "spend": 51.46,
           "cpl": null,
-          "impressions": 10610,
+          "impressions": 10614,
           "clicks": 219
         },
         {
           "fecha": "2026-12-24",
           "leads": 0,
-          "messaging_conversations": 10,
+          "messaging_conversations": 12,
           "other_leads": 0,
-          "spend": 22.19,
+          "spend": 25.27,
           "cpl": null,
-          "impressions": 5469,
-          "clicks": 119
+          "impressions": 6224,
+          "clicks": 133
         }
       ]
     },
