@@ -2,7 +2,7 @@
   "metadata": {
     "since": "2026-08-01",
     "until": "2026-12-27",
-    "fecha_referencia": "2026-12-26",
+    "fecha_referencia": "2026-12-27",
     "generated_at": "2026-12-27",
     "meses_disponibles": [
       "2026-09",
@@ -249,67 +249,67 @@
       "Juntos": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 26,
-        "gasto_actual": 7953.34,
-        "gasto_mes_pasado": 7748.49,
+        "dias_comparados": 27,
+        "gasto_actual": 8158.95,
+        "gasto_mes_pasado": 7964.89,
         "var_gasto": {
-          "abs": 204.85,
-          "pct": 2.6
+          "abs": 194.06,
+          "pct": 2.4
         },
-        "leads_actual": 1204,
-        "leads_mes_pasado": 1686,
+        "leads_actual": 1235,
+        "leads_mes_pasado": 1724,
         "var_leads": {
-          "abs": -482,
-          "pct": -28.6
+          "abs": -489,
+          "pct": -28.4
         },
         "cpl_actual": 6.61,
-        "cpl_mes_pasado": 4.6,
+        "cpl_mes_pasado": 4.62,
         "var_cpl": {
-          "abs": 2.01,
-          "pct": 43.7
+          "abs": 1.99,
+          "pct": 43.1
         }
       },
       "Motoria": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 26,
-        "gasto_actual": 5883.38,
-        "gasto_mes_pasado": 4954.53,
+        "dias_comparados": 27,
+        "gasto_actual": 6018.0,
+        "gasto_mes_pasado": 5096.87,
         "var_gasto": {
-          "abs": 928.85,
-          "pct": 18.7
+          "abs": 921.13,
+          "pct": 18.1
         },
-        "leads_actual": 870,
-        "leads_mes_pasado": 1085,
+        "leads_actual": 890,
+        "leads_mes_pasado": 1108,
         "var_leads": {
-          "abs": -215,
-          "pct": -19.8
+          "abs": -218,
+          "pct": -19.7
         },
         "cpl_actual": 6.76,
-        "cpl_mes_pasado": 4.57,
+        "cpl_mes_pasado": 4.6,
         "var_cpl": {
-          "abs": 2.19,
-          "pct": 47.9
+          "abs": 2.16,
+          "pct": 47.0
         }
       },
       "Jetour": {
         "mes": "2026-12",
         "mes_anterior": "2026-11",
-        "dias_comparados": 26,
-        "gasto_actual": 2069.96,
-        "gasto_mes_pasado": 2793.96,
+        "dias_comparados": 27,
+        "gasto_actual": 2140.95,
+        "gasto_mes_pasado": 2868.02,
         "var_gasto": {
-          "abs": -724.0,
-          "pct": -25.9
+          "abs": -727.07,
+          "pct": -25.4
         },
-        "leads_actual": 334,
-        "leads_mes_pasado": 601,
+        "leads_actual": 345,
+        "leads_mes_pasado": 616,
         "var_leads": {
-          "abs": -267,
-          "pct": -44.4
+          "abs": -271,
+          "pct": -44.0
         },
-        "cpl_actual": 6.2,
-        "cpl_mes_pasado": 4.65,
+        "cpl_actual": 6.21,
+        "cpl_mes_pasado": 4.66,
         "var_cpl": {
           "abs": 1.55,
           "pct": 33.3
@@ -3535,10 +3535,10 @@
       "scope": "Juntos",
       "leads": 64,
       "messaging_conversations": 34,
-      "spend": 464.15,
+      "spend": 464.26,
       "cpl_diario": 7.25,
       "promedio_movil_7d": 45.71,
-      "impressions": 137706,
+      "impressions": 137735,
       "clicks": 2493,
       "fecha_mes_pasado": "2026-11-25",
       "leads_mes_pasado": 46,
@@ -3548,30 +3548,52 @@
       },
       "spend_mes_pasado": 214.56,
       "var_spend_vs_mes_pasado": {
-        "abs": 249.59,
-        "pct": 116.3
+        "abs": 249.7,
+        "pct": 116.4
       }
     },
     {
       "fecha": "2026-12-26",
       "scope": "Juntos",
-      "leads": 62,
-      "messaging_conversations": 31,
-      "spend": 407.24,
-      "cpl_diario": 6.57,
-      "promedio_movil_7d": 51.0,
-      "impressions": 128190,
-      "clicks": 2315,
+      "leads": 70,
+      "messaging_conversations": 35,
+      "spend": 457.07,
+      "cpl_diario": 6.53,
+      "promedio_movil_7d": 52.14,
+      "impressions": 148561,
+      "clicks": 2772,
       "fecha_mes_pasado": "2026-11-26",
       "leads_mes_pasado": 27,
       "var_leads_vs_mes_pasado": {
-        "abs": 35,
-        "pct": 129.6
+        "abs": 43,
+        "pct": 159.3
       },
       "spend_mes_pasado": 214.44,
       "var_spend_vs_mes_pasado": {
-        "abs": 192.8,
-        "pct": 89.9
+        "abs": 242.63,
+        "pct": 113.1
+      }
+    },
+    {
+      "fecha": "2026-12-27",
+      "scope": "Juntos",
+      "leads": 23,
+      "messaging_conversations": 13,
+      "spend": 155.67,
+      "cpl_diario": 6.77,
+      "promedio_movil_7d": 51.29,
+      "impressions": 43347,
+      "clicks": 835,
+      "fecha_mes_pasado": "2026-11-27",
+      "leads_mes_pasado": 38,
+      "var_leads_vs_mes_pasado": {
+        "abs": -15,
+        "pct": -39.5
+      },
+      "spend_mes_pasado": 216.4,
+      "var_spend_vs_mes_pasado": {
+        "abs": -60.73,
+        "pct": -28.1
       }
     },
     {
@@ -6791,10 +6813,10 @@
       "scope": "Motoria",
       "leads": 37,
       "messaging_conversations": 32,
-      "spend": 247.21,
+      "spend": 247.31,
       "cpl_diario": 6.68,
       "promedio_movil_7d": 33.14,
-      "impressions": 68858,
+      "impressions": 68874,
       "clicks": 1460,
       "fecha_mes_pasado": "2026-11-25",
       "leads_mes_pasado": 30,
@@ -6804,30 +6826,52 @@
       },
       "spend_mes_pasado": 141.97,
       "var_spend_vs_mes_pasado": {
-        "abs": 105.24,
-        "pct": 74.1
+        "abs": 105.34,
+        "pct": 74.2
       }
     },
     {
       "fecha": "2026-12-26",
       "scope": "Motoria",
-      "leads": 31,
-      "messaging_conversations": 31,
-      "spend": 221.21,
-      "cpl_diario": 7.14,
-      "promedio_movil_7d": 34.0,
-      "impressions": 70578,
-      "clicks": 1373,
+      "leads": 37,
+      "messaging_conversations": 35,
+      "spend": 259.16,
+      "cpl_diario": 7.0,
+      "promedio_movil_7d": 34.86,
+      "impressions": 85266,
+      "clicks": 1723,
       "fecha_mes_pasado": "2026-11-26",
       "leads_mes_pasado": 18,
       "var_leads_vs_mes_pasado": {
-        "abs": 13,
-        "pct": 72.2
+        "abs": 19,
+        "pct": 105.6
       },
       "spend_mes_pasado": 138.1,
       "var_spend_vs_mes_pasado": {
-        "abs": 83.11,
-        "pct": 60.2
+        "abs": 121.06,
+        "pct": 87.7
+      }
+    },
+    {
+      "fecha": "2026-12-27",
+      "scope": "Motoria",
+      "leads": 14,
+      "messaging_conversations": 12,
+      "spend": 96.57,
+      "cpl_diario": 6.9,
+      "promedio_movil_7d": 32.71,
+      "impressions": 25871,
+      "clicks": 515,
+      "fecha_mes_pasado": "2026-11-27",
+      "leads_mes_pasado": 23,
+      "var_leads_vs_mes_pasado": {
+        "abs": -9,
+        "pct": -39.1
+      },
+      "spend_mes_pasado": 142.34,
+      "var_spend_vs_mes_pasado": {
+        "abs": -45.77,
+        "pct": -32.2
       }
     },
     {
@@ -10047,10 +10091,10 @@
       "scope": "Jetour",
       "leads": 27,
       "messaging_conversations": 2,
-      "spend": 216.94,
-      "cpl_diario": 8.03,
+      "spend": 216.95,
+      "cpl_diario": 8.04,
       "promedio_movil_7d": 12.57,
-      "impressions": 68848,
+      "impressions": 68861,
       "clicks": 1033,
       "fecha_mes_pasado": "2026-11-25",
       "leads_mes_pasado": 16,
@@ -10060,30 +10104,52 @@
       },
       "spend_mes_pasado": 72.59,
       "var_spend_vs_mes_pasado": {
-        "abs": 144.35,
+        "abs": 144.36,
         "pct": 198.9
       }
     },
     {
       "fecha": "2026-12-26",
       "scope": "Jetour",
-      "leads": 31,
+      "leads": 33,
       "messaging_conversations": 0,
-      "spend": 186.03,
+      "spend": 197.91,
       "cpl_diario": 6.0,
-      "promedio_movil_7d": 17.0,
-      "impressions": 57612,
-      "clicks": 942,
+      "promedio_movil_7d": 17.29,
+      "impressions": 63295,
+      "clicks": 1049,
       "fecha_mes_pasado": "2026-11-26",
       "leads_mes_pasado": 9,
       "var_leads_vs_mes_pasado": {
-        "abs": 22,
-        "pct": 244.4
+        "abs": 24,
+        "pct": 266.7
       },
       "spend_mes_pasado": 76.34,
       "var_spend_vs_mes_pasado": {
-        "abs": 109.69,
-        "pct": 143.7
+        "abs": 121.57,
+        "pct": 159.2
+      }
+    },
+    {
+      "fecha": "2026-12-27",
+      "scope": "Jetour",
+      "leads": 9,
+      "messaging_conversations": 1,
+      "spend": 59.1,
+      "cpl_diario": 6.57,
+      "promedio_movil_7d": 18.57,
+      "impressions": 17476,
+      "clicks": 320,
+      "fecha_mes_pasado": "2026-11-27",
+      "leads_mes_pasado": 15,
+      "var_leads_vs_mes_pasado": {
+        "abs": -6,
+        "pct": -40.0
+      },
+      "spend_mes_pasado": 74.06,
+      "var_spend_vs_mes_pasado": {
+        "abs": -14.96,
+        "pct": -20.2
       }
     }
   ],
@@ -10099,10 +10165,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 4153,
-      "total_messaging_conversations": 35,
-      "total_spend": 16617.12,
-      "cpl_promedio": 4.0,
+      "total_leads": 4164,
+      "total_messaging_conversations": 36,
+      "total_spend": 16688.11,
+      "cpl_promedio": 4.01,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -11569,20 +11635,30 @@
           "leads": 27,
           "messaging_conversations": 2,
           "other_leads": 0,
-          "spend": 216.94,
-          "cpl": 8.03,
-          "impressions": 68848,
+          "spend": 216.95,
+          "cpl": 8.04,
+          "impressions": 68861,
           "clicks": 1033
         },
         {
           "fecha": "2026-12-26",
-          "leads": 31,
+          "leads": 33,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 186.03,
+          "spend": 197.91,
           "cpl": 6.0,
-          "impressions": 57612,
-          "clicks": 942
+          "impressions": 63295,
+          "clicks": 1049
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 9,
+          "messaging_conversations": 1,
+          "other_leads": 0,
+          "spend": 59.1,
+          "cpl": 6.57,
+          "impressions": 17476,
+          "clicks": 320
         }
       ]
     },
@@ -13074,6 +13150,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -14579,6 +14665,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -16070,6 +16166,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -17575,6 +17681,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -19066,6 +19182,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -20571,6 +20697,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -22062,6 +22198,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -23567,6 +23713,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -25065,6 +25221,1524 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        }
+      ]
+    },
+    {
+      "brand": "Motoria",
+      "account_id": "1503346277819510",
+      "platform": "Meta",
+      "marca": "Jetour",
+      "campaign_id": "120252517767620040",
+      "campaign_name": "[LEADS][MOTORIA][DIC26] Formularios evergreen",
+      "objective": "OUTCOME_LEADS",
+      "effective_status": "ACTIVE",
+      "daily_budget": null,
+      "lifetime_budget": null,
+      "total_leads": 192,
+      "total_messaging_conversations": 4,
+      "total_spend": 1526.56,
+      "cpl_promedio": 7.95,
+      "historial_diario": [
+        {
+          "fecha": "2026-08-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-31",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-31",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 4,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 35.47,
+          "cpl": 8.87,
+          "impressions": 7218,
+          "clicks": 191
+        },
+        {
+          "fecha": "2026-12-11",
+          "leads": 9,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 82.97,
+          "cpl": 9.22,
+          "impressions": 14049,
+          "clicks": 342
+        },
+        {
+          "fecha": "2026-12-12",
+          "leads": 15,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 112.04,
+          "cpl": 7.47,
+          "impressions": 19375,
+          "clicks": 459
+        },
+        {
+          "fecha": "2026-12-13",
+          "leads": 23,
+          "messaging_conversations": 1,
+          "other_leads": 0,
+          "spend": 108.52,
+          "cpl": 4.72,
+          "impressions": 20882,
+          "clicks": 513
+        },
+        {
+          "fecha": "2026-12-14",
+          "leads": 10,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 78.33,
+          "cpl": 7.83,
+          "impressions": 18717,
+          "clicks": 383
+        },
+        {
+          "fecha": "2026-12-15",
+          "leads": 10,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 83.17,
+          "cpl": 8.32,
+          "impressions": 19139,
+          "clicks": 444
+        },
+        {
+          "fecha": "2026-12-16",
+          "leads": 6,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 91.04,
+          "cpl": 15.17,
+          "impressions": 22336,
+          "clicks": 512
+        },
+        {
+          "fecha": "2026-12-17",
+          "leads": 14,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 83.63,
+          "cpl": 5.97,
+          "impressions": 20660,
+          "clicks": 472
+        },
+        {
+          "fecha": "2026-12-18",
+          "leads": 8,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 97.33,
+          "cpl": 12.17,
+          "impressions": 22246,
+          "clicks": 444
+        },
+        {
+          "fecha": "2026-12-19",
+          "leads": 5,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 97.58,
+          "cpl": 19.52,
+          "impressions": 23709,
+          "clicks": 466
+        },
+        {
+          "fecha": "2026-12-20",
+          "leads": 9,
+          "messaging_conversations": 1,
+          "other_leads": 0,
+          "spend": 86.69,
+          "cpl": 9.63,
+          "impressions": 21871,
+          "clicks": 490
+        },
+        {
+          "fecha": "2026-12-21",
+          "leads": 15,
+          "messaging_conversations": 2,
+          "other_leads": 0,
+          "spend": 85.47,
+          "cpl": 5.7,
+          "impressions": 19500,
+          "clicks": 435
+        },
+        {
+          "fecha": "2026-12-22",
+          "leads": 12,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 90.23,
+          "cpl": 7.52,
+          "impressions": 20786,
+          "clicks": 427
+        },
+        {
+          "fecha": "2026-12-23",
+          "leads": 9,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 80.83,
+          "cpl": 8.98,
+          "impressions": 16120,
+          "clicks": 356
+        },
+        {
+          "fecha": "2026-12-24",
+          "leads": 7,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 73.92,
+          "cpl": 10.56,
+          "impressions": 17949,
+          "clicks": 296
+        },
+        {
+          "fecha": "2026-12-25",
+          "leads": 11,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 103.25,
+          "cpl": 9.39,
+          "impressions": 26746,
+          "clicks": 538
+        },
+        {
+          "fecha": "2026-12-26",
+          "leads": 16,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 101.34,
+          "cpl": 6.33,
+          "impressions": 35489,
+          "clicks": 713
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 9,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 34.75,
+          "cpl": 3.86,
+          "impressions": 10192,
+          "clicks": 197
         }
       ]
     },
@@ -26563,1327 +28237,9 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
-        }
-      ]
-    },
-    {
-      "brand": "Motoria",
-      "account_id": "1503346277819510",
-      "platform": "Meta",
-      "marca": "Jetour",
-      "campaign_id": "120252517767620040",
-      "campaign_name": "[LEADS][MOTORIA][DIC26] Formularios evergreen",
-      "objective": "OUTCOME_LEADS",
-      "effective_status": "ACTIVE",
-      "daily_budget": null,
-      "lifetime_budget": null,
-      "total_leads": 179,
-      "total_messaging_conversations": 4,
-      "total_spend": 1474.48,
-      "cpl_promedio": 8.24,
-      "historial_diario": [
-        {
-          "fecha": "2026-08-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-31",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-31",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
         },
         {
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -27891,176 +28247,6 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
-        },
-        {
-          "fecha": "2026-12-10",
-          "leads": 4,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 35.47,
-          "cpl": 8.87,
-          "impressions": 7218,
-          "clicks": 191
-        },
-        {
-          "fecha": "2026-12-11",
-          "leads": 9,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 82.97,
-          "cpl": 9.22,
-          "impressions": 14049,
-          "clicks": 342
-        },
-        {
-          "fecha": "2026-12-12",
-          "leads": 15,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 112.04,
-          "cpl": 7.47,
-          "impressions": 19375,
-          "clicks": 459
-        },
-        {
-          "fecha": "2026-12-13",
-          "leads": 23,
-          "messaging_conversations": 1,
-          "other_leads": 0,
-          "spend": 108.52,
-          "cpl": 4.72,
-          "impressions": 20882,
-          "clicks": 513
-        },
-        {
-          "fecha": "2026-12-14",
-          "leads": 10,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 78.33,
-          "cpl": 7.83,
-          "impressions": 18717,
-          "clicks": 383
-        },
-        {
-          "fecha": "2026-12-15",
-          "leads": 10,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 83.17,
-          "cpl": 8.32,
-          "impressions": 19139,
-          "clicks": 444
-        },
-        {
-          "fecha": "2026-12-16",
-          "leads": 6,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 91.04,
-          "cpl": 15.17,
-          "impressions": 22336,
-          "clicks": 512
-        },
-        {
-          "fecha": "2026-12-17",
-          "leads": 14,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 83.63,
-          "cpl": 5.97,
-          "impressions": 20660,
-          "clicks": 472
-        },
-        {
-          "fecha": "2026-12-18",
-          "leads": 8,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 97.33,
-          "cpl": 12.17,
-          "impressions": 22246,
-          "clicks": 444
-        },
-        {
-          "fecha": "2026-12-19",
-          "leads": 5,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 97.58,
-          "cpl": 19.52,
-          "impressions": 23709,
-          "clicks": 466
-        },
-        {
-          "fecha": "2026-12-20",
-          "leads": 9,
-          "messaging_conversations": 1,
-          "other_leads": 0,
-          "spend": 86.69,
-          "cpl": 9.63,
-          "impressions": 21871,
-          "clicks": 490
-        },
-        {
-          "fecha": "2026-12-21",
-          "leads": 15,
-          "messaging_conversations": 2,
-          "other_leads": 0,
-          "spend": 85.47,
-          "cpl": 5.7,
-          "impressions": 19500,
-          "clicks": 435
-        },
-        {
-          "fecha": "2026-12-22",
-          "leads": 12,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 90.23,
-          "cpl": 7.52,
-          "impressions": 20786,
-          "clicks": 427
-        },
-        {
-          "fecha": "2026-12-23",
-          "leads": 9,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 80.83,
-          "cpl": 8.98,
-          "impressions": 16120,
-          "clicks": 356
-        },
-        {
-          "fecha": "2026-12-24",
-          "leads": 7,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 73.92,
-          "cpl": 10.56,
-          "impressions": 17949,
-          "clicks": 296
-        },
-        {
-          "fecha": "2026-12-25",
-          "leads": 11,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 103.21,
-          "cpl": 9.38,
-          "impressions": 26740,
-          "clicks": 538
-        },
-        {
-          "fecha": "2026-12-26",
-          "leads": 12,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 84.05,
-          "cpl": 7.0,
-          "impressions": 28338,
-          "clicks": 528
         }
       ]
     },
@@ -29552,6 +29738,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -31057,6 +31253,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -32548,6 +32754,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -34053,6 +34269,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -34067,10 +34293,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 113,
+      "total_leads": 117,
       "total_messaging_conversations": 1,
-      "total_spend": 324.79,
-      "cpl_promedio": 2.87,
+      "total_spend": 334.13,
+      "cpl_promedio": 2.86,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -35537,20 +35763,30 @@
           "leads": 6,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 18.94,
+          "spend": 18.95,
           "cpl": 3.16,
-          "impressions": 6814,
+          "impressions": 6817,
           "clicks": 182
         },
         {
           "fecha": "2026-12-26",
-          "leads": 5,
+          "leads": 6,
           "messaging_conversations": 1,
           "other_leads": 0,
-          "spend": 16.54,
-          "cpl": 3.31,
-          "impressions": 6248,
-          "clicks": 144
+          "spend": 20.18,
+          "cpl": 3.36,
+          "impressions": 7890,
+          "clicks": 204
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 3,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.69,
+          "cpl": 1.9,
+          "impressions": 2051,
+          "clicks": 56
         }
       ]
     },
@@ -37042,6 +37278,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -38547,6 +38793,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -40045,6 +40301,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -40061,8 +40327,8 @@
       "lifetime_budget": null,
       "total_leads": 93,
       "total_messaging_conversations": 0,
-      "total_spend": 724.26,
-      "cpl_promedio": 7.79,
+      "total_spend": 746.23,
+      "cpl_promedio": 8.02,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -41529,9 +41795,9 @@
           "leads": 10,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 44.56,
+          "spend": 44.57,
           "cpl": 4.46,
-          "impressions": 14643,
+          "impressions": 14648,
           "clicks": 251
         },
         {
@@ -41539,10 +41805,20 @@
           "leads": 4,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 37.57,
-          "cpl": 9.39,
-          "impressions": 14262,
-          "clicks": 201
+          "spend": 45.19,
+          "cpl": 11.3,
+          "impressions": 17351,
+          "clicks": 247
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 14.34,
+          "cpl": null,
+          "impressions": 4327,
+          "clicks": 49
         }
       ]
     },
@@ -43041,6 +43317,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -43055,10 +43341,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 79,
+      "total_leads": 80,
       "total_messaging_conversations": 1,
-      "total_spend": 121.35,
-      "cpl_promedio": 1.54,
+      "total_spend": 125.67,
+      "cpl_promedio": 1.57,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -44535,10 +44821,20 @@
           "leads": 5,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 5.64,
-          "cpl": 1.13,
-          "impressions": 2192,
-          "clicks": 92
+          "spend": 6.5,
+          "cpl": 1.3,
+          "impressions": 2666,
+          "clicks": 105
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 3.46,
+          "cpl": 3.46,
+          "impressions": 1239,
+          "clicks": 39
         }
       ]
     },
@@ -46030,6 +46326,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -47535,6 +47841,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -47549,10 +47865,10 @@
       "effective_status": "ACTIVE",
       "daily_budget": null,
       "lifetime_budget": null,
-      "total_leads": 35,
+      "total_leads": 36,
       "total_messaging_conversations": 1,
-      "total_spend": 163.93,
-      "cpl_promedio": 4.68,
+      "total_spend": 168.92,
+      "cpl_promedio": 4.69,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -49029,10 +49345,20 @@
           "leads": 3,
           "messaging_conversations": 0,
           "other_leads": 0,
-          "spend": 8.57,
-          "cpl": 2.86,
-          "impressions": 1727,
-          "clicks": 41
+          "spend": 10.38,
+          "cpl": 3.46,
+          "impressions": 2223,
+          "clicks": 54
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 3.18,
+          "cpl": 3.18,
+          "impressions": 814,
+          "clicks": 17
         }
       ]
     },
@@ -50524,6 +50850,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -52029,6 +52365,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -53527,6 +53873,1524 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        }
+      ]
+    },
+    {
+      "brand": "Motoria",
+      "account_id": "1503346277819510",
+      "platform": "Meta",
+      "marca": "Karry",
+      "campaign_id": "120252517767890040",
+      "campaign_name": "[NAVIDAD][MOTORIA][DIC26] Formularios",
+      "objective": "OUTCOME_LEADS",
+      "effective_status": "ACTIVE",
+      "daily_budget": null,
+      "lifetime_budget": null,
+      "total_leads": 15,
+      "total_messaging_conversations": 0,
+      "total_spend": 84.51,
+      "cpl_promedio": 5.63,
+      "historial_diario": [
+        {
+          "fecha": "2026-08-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-08-31",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-09-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-10-31",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-10",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-11",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-12",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-13",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-14",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-17",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-18",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-22",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-23",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-28",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-29",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-11-30",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-01",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-02",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-03",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-04",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-05",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-06",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-07",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-08",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-09",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-10",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 1.26,
+          "cpl": 1.26,
+          "impressions": 278,
+          "clicks": 6
+        },
+        {
+          "fecha": "2026-12-11",
+          "leads": 3,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.34,
+          "cpl": 1.78,
+          "impressions": 1327,
+          "clicks": 29
+        },
+        {
+          "fecha": "2026-12-12",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.77,
+          "cpl": 5.77,
+          "impressions": 1015,
+          "clicks": 22
+        },
+        {
+          "fecha": "2026-12-13",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.66,
+          "cpl": 5.66,
+          "impressions": 1530,
+          "clicks": 29
+        },
+        {
+          "fecha": "2026-12-14",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.49,
+          "cpl": 4.49,
+          "impressions": 1048,
+          "clicks": 15
+        },
+        {
+          "fecha": "2026-12-15",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.36,
+          "cpl": null,
+          "impressions": 1347,
+          "clicks": 20
+        },
+        {
+          "fecha": "2026-12-16",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 3.96,
+          "cpl": null,
+          "impressions": 1133,
+          "clicks": 11
+        },
+        {
+          "fecha": "2026-12-17",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.95,
+          "cpl": 4.95,
+          "impressions": 1056,
+          "clicks": 16
+        },
+        {
+          "fecha": "2026-12-18",
+          "leads": 1,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.71,
+          "cpl": 5.71,
+          "impressions": 1194,
+          "clicks": 16
+        },
+        {
+          "fecha": "2026-12-19",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.77,
+          "cpl": null,
+          "impressions": 968,
+          "clicks": 11
+        },
+        {
+          "fecha": "2026-12-20",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.79,
+          "cpl": null,
+          "impressions": 1113,
+          "clicks": 22
+        },
+        {
+          "fecha": "2026-12-21",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.89,
+          "cpl": null,
+          "impressions": 895,
+          "clicks": 15
+        },
+        {
+          "fecha": "2026-12-22",
+          "leads": 2,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.94,
+          "cpl": 2.47,
+          "impressions": 827,
+          "clicks": 12
+        },
+        {
+          "fecha": "2026-12-23",
+          "leads": 2,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.2,
+          "cpl": 2.6,
+          "impressions": 826,
+          "clicks": 23
+        },
+        {
+          "fecha": "2026-12-24",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.03,
+          "cpl": null,
+          "impressions": 802,
+          "clicks": 10
+        },
+        {
+          "fecha": "2026-12-25",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 4.53,
+          "cpl": null,
+          "impressions": 891,
+          "clicks": 11
+        },
+        {
+          "fecha": "2026-12-26",
+          "leads": 2,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 5.46,
+          "cpl": 2.73,
+          "impressions": 1188,
+          "clicks": 22
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 2.4,
+          "cpl": null,
+          "impressions": 497,
+          "clicks": 6
         }
       ]
     },
@@ -55025,1327 +56889,9 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
-        }
-      ]
-    },
-    {
-      "brand": "Motoria",
-      "account_id": "1503346277819510",
-      "platform": "Meta",
-      "marca": "Karry",
-      "campaign_id": "120252517767890040",
-      "campaign_name": "[NAVIDAD][MOTORIA][DIC26] Formularios",
-      "objective": "OUTCOME_LEADS",
-      "effective_status": "ACTIVE",
-      "daily_budget": null,
-      "lifetime_budget": null,
-      "total_leads": 14,
-      "total_messaging_conversations": 0,
-      "total_spend": 81.02,
-      "cpl_promedio": 5.79,
-      "historial_diario": [
-        {
-          "fecha": "2026-08-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-08-31",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-09-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-10-31",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-09",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-10",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-11",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-12",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-13",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-14",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-17",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-18",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-22",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-23",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-26",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-27",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-28",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-29",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-11-30",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-01",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-02",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-03",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-04",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-05",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-06",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-07",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
-        },
-        {
-          "fecha": "2026-12-08",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 0.0,
-          "cpl": null,
-          "impressions": 0,
-          "clicks": 0
         },
         {
-          "fecha": "2026-12-09",
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -56353,176 +56899,6 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
-        },
-        {
-          "fecha": "2026-12-10",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 1.26,
-          "cpl": 1.26,
-          "impressions": 278,
-          "clicks": 6
-        },
-        {
-          "fecha": "2026-12-11",
-          "leads": 3,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.34,
-          "cpl": 1.78,
-          "impressions": 1327,
-          "clicks": 29
-        },
-        {
-          "fecha": "2026-12-12",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.77,
-          "cpl": 5.77,
-          "impressions": 1015,
-          "clicks": 22
-        },
-        {
-          "fecha": "2026-12-13",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.66,
-          "cpl": 5.66,
-          "impressions": 1530,
-          "clicks": 29
-        },
-        {
-          "fecha": "2026-12-14",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.49,
-          "cpl": 4.49,
-          "impressions": 1048,
-          "clicks": 15
-        },
-        {
-          "fecha": "2026-12-15",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.36,
-          "cpl": null,
-          "impressions": 1347,
-          "clicks": 20
-        },
-        {
-          "fecha": "2026-12-16",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 3.96,
-          "cpl": null,
-          "impressions": 1133,
-          "clicks": 11
-        },
-        {
-          "fecha": "2026-12-17",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.95,
-          "cpl": 4.95,
-          "impressions": 1056,
-          "clicks": 16
-        },
-        {
-          "fecha": "2026-12-18",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.71,
-          "cpl": 5.71,
-          "impressions": 1194,
-          "clicks": 16
-        },
-        {
-          "fecha": "2026-12-19",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.77,
-          "cpl": null,
-          "impressions": 968,
-          "clicks": 11
-        },
-        {
-          "fecha": "2026-12-20",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.79,
-          "cpl": null,
-          "impressions": 1113,
-          "clicks": 22
-        },
-        {
-          "fecha": "2026-12-21",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.89,
-          "cpl": null,
-          "impressions": 895,
-          "clicks": 15
-        },
-        {
-          "fecha": "2026-12-22",
-          "leads": 2,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.94,
-          "cpl": 2.47,
-          "impressions": 827,
-          "clicks": 12
-        },
-        {
-          "fecha": "2026-12-23",
-          "leads": 2,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 5.2,
-          "cpl": 2.6,
-          "impressions": 826,
-          "clicks": 23
-        },
-        {
-          "fecha": "2026-12-24",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.03,
-          "cpl": null,
-          "impressions": 802,
-          "clicks": 10
-        },
-        {
-          "fecha": "2026-12-25",
-          "leads": 0,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.53,
-          "cpl": null,
-          "impressions": 891,
-          "clicks": 11
-        },
-        {
-          "fecha": "2026-12-26",
-          "leads": 1,
-          "messaging_conversations": 0,
-          "other_leads": 0,
-          "spend": 4.37,
-          "cpl": 4.37,
-          "impressions": 914,
-          "clicks": 16
         }
       ]
     },
@@ -58021,6 +58397,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -58036,9 +58422,9 @@
       "daily_budget": null,
       "lifetime_budget": 1200.0,
       "total_leads": 2,
-      "total_messaging_conversations": 370,
-      "total_spend": 941.5,
-      "cpl_promedio": 470.75,
+      "total_messaging_conversations": 386,
+      "total_spend": 979.93,
+      "cpl_promedio": 489.96,
       "historial_diario": [
         {
           "fecha": "2026-08-01",
@@ -59505,20 +59891,30 @@
           "leads": 0,
           "messaging_conversations": 32,
           "other_leads": 0,
-          "spend": 58.28,
+          "spend": 58.32,
           "cpl": null,
-          "impressions": 15478,
+          "impressions": 15480,
           "clicks": 340
         },
         {
           "fecha": "2026-12-26",
           "leads": 1,
-          "messaging_conversations": 30,
+          "messaging_conversations": 34,
           "other_leads": 0,
-          "spend": 64.47,
-          "cpl": 64.47,
-          "impressions": 16897,
-          "clicks": 351
+          "spend": 70.11,
+          "cpl": 70.11,
+          "impressions": 18459,
+          "clicks": 378
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 12,
+          "other_leads": 0,
+          "spend": 32.75,
+          "cpl": null,
+          "impressions": 6751,
+          "clicks": 151
         }
       ]
     },
@@ -61010,6 +61406,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -62515,6 +62921,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -64006,6 +64422,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -65511,6 +65937,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -67002,6 +67438,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -68507,6 +68953,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -69998,6 +70454,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -71503,6 +71969,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -72994,6 +73470,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
@@ -74499,6 +74985,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -75997,6 +76493,16 @@
           "cpl": null,
           "impressions": 0,
           "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
         }
       ]
     },
@@ -77488,6 +77994,16 @@
         },
         {
           "fecha": "2026-12-26",
+          "leads": 0,
+          "messaging_conversations": 0,
+          "other_leads": 0,
+          "spend": 0.0,
+          "cpl": null,
+          "impressions": 0,
+          "clicks": 0
+        },
+        {
+          "fecha": "2026-12-27",
           "leads": 0,
           "messaging_conversations": 0,
           "other_leads": 0,
